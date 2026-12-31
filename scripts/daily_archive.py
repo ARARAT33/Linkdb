@@ -18,7 +18,8 @@ def main():
     if not access or not secret:
         raise RuntimeError("Missing IA_ACCESS_KEY or IA_SECRET_KEY GitHub Actions secrets")
     # At 20:00 UTC it is already 00:00 on the next date in Yerevan.
-    archive_date = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4) - dt.timedelta(days=1)).date().isoformat()
+    local_now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)
+    archive_date = (local_now.date() - dt.timedelta(days=1) if local_now.hour == 0 else local_now.date()).isoformat()
     delta = DAILY / f"{archive_date}.jsonl"
     if not delta.exists():
         delta.write_text("", encoding="utf-8")
