@@ -61,6 +61,7 @@ https://sv.wikipedia.org/wiki/Portal:Huvudsida
 https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0_%D1%81%D1%82%D0%BE%D1%80%D1%96%D0%BD%D0%BA%D0%B0
 https://vi.wikipedia.org/wiki/Trang_Ch%C3%ADnh
 https://war.wikipedia.org/wiki/Syahan_nga_Pakli
+https://www.bbc.co.uk/
 https://www.bbc.co.uk/accessibility
 https://www.bbc.com/
 https://www.bbc.com/arts
