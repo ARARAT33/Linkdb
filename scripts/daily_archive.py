@@ -101,8 +101,19 @@ def main() -> int:
     run_id = os.environ.get("GITHUB_RUN_ID") or dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     run_attempt = os.environ.get("GITHUB_RUN_ATTEMPT", "1")
     run_file = RUN_DATA / f"{run_id}-{run_attempt}.jsonl"
+    run_records = []
+    for raw in all_raw:
+        url = normalize(raw)
+        if url:
+            run_records.append({
+                "url": url,
+                "url_sha256": hashlib.sha256(url.encode("utf-8")).hexdigest(),
+                "discovered_date_utc": date,
+                "source": "SpiderNet",
+            })
+    run_records = sorted({row["url"]: row for row in run_records}.values(), key=lambda row: row["url"])
     with run_file.open("w", encoding="utf-8") as f:
-        for row in records:
+        for row in run_records:
             f.write(json.dumps(row, ensure_ascii=False, sort_keys=True) + "\n")
 
     # Rebuild the public master index from the previous master, daily shards and live crawler API.
@@ -143,7 +154,7 @@ def main() -> int:
         "urls": full_rows,
     }
     FULL_FILE.write_text(json.dumps(full_payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    print(f"Run result: {run_file.relative_to(ROOT)} ({len(records)} new URLs)")
+    print(f"Run result: {run_file.relative_to(ROOT)} ({len(run_records)} observed URLs)")
     print(f"Master index: {FULL_FILE.relative_to(ROOT)} ({len(full_rows)} total URLs)")
 
     if not records:
