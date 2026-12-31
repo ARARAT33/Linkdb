@@ -7,7 +7,7 @@ Permanent, versioned URL archive for SpiderNet. This repository stores daily **n
 1. The daily GitHub Actions job reads SpiderNet's public `/api/links` endpoint.
 2. It normalizes URLs, removes duplicates, and compares them with `data/seen_urls.txt`.
 3. Only previously unseen URLs are written to `data/daily/YYYY-MM-DD.jsonl`.
-4. The daily delta is uploaded to the existing Internet Archive item `aweone`.
+4. The daily delta is uploaded as a separate dated Internet Archive item and assigned to the `aweone` collection.
 5. The GitHub commit and manifest provide a versioned secondary copy.
 
 The job does not delete or overwrite older daily files. Re-running the same date is idempotent: it uploads only URLs not already in the ledger.
@@ -24,10 +24,10 @@ No credentials belong in this repository.
 ## Target
 
 - SpiderNet API: https://spidernet.araratavetisyan777999.workers.dev
-- Internet Archive item: https://archive.org/details/aweone
+- Internet Archive collection target: https://archive.org/details/aweone
 - Daily workflow: `.github/workflows/daily-archive.yml`
 
-Note: `/details/aweone` identifies an Internet Archive item. The workflow uploads files to that item; it does not assume that the item is itself a collection. If it is a collection identifier, Internet Archive must confirm it is a valid upload target and that the account has permission.
+Note: `/details/aweone` identifies an Internet Archive item. The workflow creates one dated item per day (for example `spidernet-links-2026-12-31`) and assigns it to the `aweone` collection. Internet Archive must recognize `aweone` as a valid collection and the account must have permission to add items.
 
 ## Deduplication
 
