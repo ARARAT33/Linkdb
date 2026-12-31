@@ -17,6 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
+      - name: Record cycle start time
+        id: cycle-clock
+        run: echo "utc_hour=$(date -u +%H)" >> "$GITHUB_OUTPUT"
       - name: Checkout Linkdb
         uses: actions/checkout@v4
         with:
@@ -28,6 +31,7 @@ jobs:
       - name: Install archive client
         run: pip install requests internetarchive
       - name: Crawl public web for this two-hour cycle
+        id: crawl
         env:
           CRAWL_SECONDS: "6900"
           CRAWL_WORKERS: "8"
@@ -41,21 +45,20 @@ jobs:
             git commit -m "SpiderNet crawl cycle: update URL index"
             git push
           fi
+      - name: Wait until midnight in Yerevan
+        if: github.event_name == 'schedule' && steps.cycle-clock.outputs.utc_hour == '18'
+        run: |
+          while [ "$(date -u +%H%M)" -lt "2000" ]; do sleep 15; done
       - name: Upload daily archive to Internet Archive at 00:00 Yerevan
-        if: github.event_name == 'schedule' && github.event.schedule == '0 */2 * * *' && steps.crawl.outcome == 'success' && github.event.repository != null
+        if: github.event_name == 'schedule' && steps.cycle-clock.outputs.utc_hour == '18'
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
           IA_COLLECTION: aweone
         run: |
-          HOUR="$(date -u +%H)"
-          if [ "$HOUR" = "18" ]; then
-            python scripts/daily_archive.py
-            git add data/
-            if ! git diff --cached --quiet; then
-              git commit -m "Finalize daily SpiderNet archive"
-              git push
-            fi
-          else
-            echo "Not the 00:00 Yerevan final cycle (current UTC hour: $HOUR); skipping IA upload."
+          python scripts/daily_archive.py
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Finalize daily SpiderNet archive"
+            git push
           fi
