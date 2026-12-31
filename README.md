@@ -34,3 +34,9 @@ Note: `/details/aweone` identifies an Internet Archive item. The workflow create
 The ledger uses normalized HTTP(S) URLs and SHA-256 hashes. URL normalization removes fragments and common tracking parameters, lowercases the host, removes default ports, and normalizes the root/trailing slash. It does not merge arbitrary query strings that may identify different pages.
 
 The crawler's own D1 unique constraints remain the first-line queue/index deduplicator; this repository is the long-term daily-export ledger.
+
+## Full database snapshots
+
+A second workflow, `.github/workflows/full-snapshot.yml`, runs daily and on exporter/workflow changes. It downloads SpiderNet's `/api/export/full` NDJSON stream, including page metadata, stored page text and the crawl queue; compresses it; splits the compressed file into numbered 20 MiB parts; and uploads the parts plus a SHA-256 manifest to both this repository and a dated Internet Archive item (`spidernet-full-YYYY-MM-DD`) in `aweone`. Reassemble the numbered parts in order and decompress with gzip to recover the NDJSON. The manifest records counts and checksums.
+
+The full snapshot is a current-state export of pages and queued URLs, not a historical version of every page. The crawler continues to use Cloudflare D1 for its live queue and index; GitHub and Internet Archive are backup/archive copies.
