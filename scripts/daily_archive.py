@@ -49,7 +49,7 @@ def read_lines(path: Path) -> set[str]:
         return {line.strip() for line in f if line.strip()}
 
 def fetch_all() -> list[str]:
-    out, offset, limit = [], 0, 500
+    out, offset, limit = [], 0, 100
     while True:
         response = SESSION.get(f"{API}/api/links", params={"limit": limit, "offset": offset}, timeout=60)
         response.raise_for_status()
