@@ -33,19 +33,41 @@ def main() -> int:
     session.headers.update({"User-Agent": "SpiderNet-Full-Archive/1.0"})
     with session.get(API + "/api/export/full", stream=True, timeout=(30, 600)) as response:
         response.raise_for_status()
+        parser = json.JSONDecoder()
+        utf8 = __import__("codecs").getincrementaldecoder("utf-8")()
+        buffer = ""
         with archive.open("wb") as raw_file:
             with gzip.GzipFile(fileobj=raw_file, mode="wb", compresslevel=6, mtime=0) as compressed:
-                for line in response.iter_lines(decode_unicode=False):
-                    if not line:
-                        continue
-                    digest.update(line + b"\n")
-                    compressed.write(line + b"\n")
-                    row = json.loads(line)
-                    records += 1
-                    if row.get("type") == "page":
-                        pages += 1
-                    elif row.get("type") == "queued":
-                        queued += 1
+                def consume(final: bool = False) -> None:
+                    nonlocal buffer, records, pages, queued
+                    while True:
+                        buffer = buffer.lstrip()
+                        if buffer.startswith(r"\n"):
+                            buffer = buffer[2:]
+                            continue
+                        if not buffer:
+                            return
+                        try:
+                            row, end = parser.raw_decode(buffer)
+                        except json.JSONDecodeError:
+                            if final:
+                                raise RuntimeError("Full export ended with incomplete or invalid JSON data")
+                            return
+                        buffer = buffer[end:]
+                        line = (json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+                        digest.update(line)
+                        compressed.write(line)
+                        records += 1
+                        if row.get("type") == "page":
+                            pages += 1
+                        elif row.get("type") == "queued":
+                            queued += 1
+                for chunk in response.iter_content(chunk_size=128 * 1024):
+                    if chunk:
+                        buffer += utf8.decode(chunk)
+                        consume()
+                buffer += utf8.decode(b"", final=True)
+                consume(final=True)
     size = archive.stat().st_size
     if records == 0:
         raise RuntimeError("Full export returned zero records; refusing to replace an archive")
