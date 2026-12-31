@@ -98,6 +98,7 @@ def main() -> int:
     with delta.open("a", encoding="utf-8") as f:
         for row in records:
             f.write(json.dumps(row, ensure_ascii=False, sort_keys=True) + "\n")
+    daily_count = sum(1 for line in delta.open(encoding="utf-8") if line.strip())
     all_seen = seen | {r["url"] for r in records}
     all_hashes = known_hashes | {r["url_sha256"] for r in records}
     LEDGER.write_text("".join(x + "\n" for x in sorted(all_seen)), encoding="utf-8")
@@ -105,7 +106,7 @@ def main() -> int:
     content = delta.read_bytes()
     manifest_data = {
         "date_utc": date,
-        "new_unique_urls": len(records),
+        "new_unique_urls": daily_count,
         "file": delta.name,
         "bytes": len(content),
         "sha256": hashlib.sha256(content).hexdigest(),
@@ -113,6 +114,15 @@ def main() -> int:
         "collection": IA_COLLECTION,
     }
     manifest.write_text(json.dumps(manifest_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    index_files = []
+    for manifest_path in sorted(DAILY.glob("*.manifest.json"), reverse=True):
+        try:
+            entry = json.loads(manifest_path.read_text(encoding="utf-8"))
+            index_files.append({"date": entry["date_utc"], "file": entry["file"], "count": int(entry["new_unique_urls"]), "bytes": int(entry["bytes"]), "sha256": entry["sha256"]})
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+    index_data = {"generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(), "total_urls": sum(x["count"] for x in index_files), "files": index_files}
+    (DATA / "index.json").write_text(json.dumps(index_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     # Upload only the daily delta and its manifest to the existing Internet Archive item.
     daily_item = f"spidernet-links-{date}"
     responses = upload(
