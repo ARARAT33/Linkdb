@@ -103,7 +103,7 @@ def main() -> int:
     run_file = RUN_DATA / f"{run_id}-{run_attempt}.jsonl"
     with run_file.open("w", encoding="utf-8") as f:
         for row in records:
-            f.write(json.dumps(row, ensure_ascii=False, sort_keys=True) + "\\n")
+            f.write(json.dumps(row, ensure_ascii=False, sort_keys=True) + "\n")
 
     # Rebuild the public master index from the previous master, daily shards and live crawler API.
     FULL_DATA.mkdir(parents=True, exist_ok=True)
@@ -142,7 +142,7 @@ def main() -> int:
         "total_urls": len(full_rows),
         "urls": full_rows,
     }
-    FULL_FILE.write_text(json.dumps(full_payload, ensure_ascii=False, separators=(",", ":")) + "\\n", encoding="utf-8")
+    FULL_FILE.write_text(json.dumps(full_payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"Run result: {run_file.relative_to(ROOT)} ({len(records)} new URLs)")
     print(f"Master index: {FULL_FILE.relative_to(ROOT)} ({len(full_rows)} total URLs)")
 
