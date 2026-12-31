@@ -13,6 +13,7 @@ import random
 import re
 import sys
 import time
+import threading
 from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode
 from urllib.robotparser import RobotFileParser
 
@@ -29,6 +30,9 @@ UA = "SpiderNetBot/1.0 (+https://spidernet.aweconnect.dpdns.org/)"
 MAX_BODY = 900_000
 MAX_LINKS = 80
 WORKERS = max(2, min(12, int(os.getenv("CRAWL_WORKERS", "8"))))
+HOST_STATE_LOCK = threading.Lock()
+HOST_LOCKS: dict[str, threading.Lock] = {}
+HOST_LAST_REQUEST: dict[str, float] = {}
 BUDGET = int(os.getenv("CRAWL_SECONDS", "6900"))
 TRACKING = {"fbclid", "gclid", "dclid", "mc_cid", "mc_eid", "ref_src"}
 
@@ -126,9 +130,20 @@ def robots_allowed(url: str, cache: dict[str, RobotFileParser]) -> bool:
 
 def fetch_page(url: str, robots_cache: dict[str, RobotFileParser]):
     try:
-        if not robots_allowed(url, robots_cache):
-            return {"url": url, "blocked": True, "links": []}
-        response = requests.get(url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml"}, timeout=(8, 18), allow_redirects=True, stream=True)
+        parsed = urlsplit(url)
+        origin = f"{parsed.scheme}://{parsed.netloc}"
+        with HOST_STATE_LOCK:
+            host_lock = HOST_LOCKS.setdefault(origin, threading.Lock())
+        with host_lock:
+            if not robots_allowed(url, robots_cache):
+                return {"url": url, "blocked": True, "links": []}
+            rp = robots_cache.get(origin)
+            delay = max(1.0, float((rp.crawl_delay(UA) if rp else None) or 1.0))
+            wait = delay - (time.monotonic() - HOST_LAST_REQUEST.get(origin, 0.0))
+            if wait > 0:
+                time.sleep(wait)
+            HOST_LAST_REQUEST[origin] = time.monotonic()
+            response = requests.get(url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml"}, timeout=(8, 18), allow_redirects=True, stream=True)
         if response.status_code >= 400:
             return {"url": url, "error": f"HTTP {response.status_code}", "links": []}
         if "text/html" not in response.headers.get("content-type", "").lower() and "xhtml" not in response.headers.get("content-type", "").lower():
