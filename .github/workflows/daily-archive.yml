@@ -1,21 +1,10 @@
-name: Daily SpiderNet archive
+name: Daily SpiderNet archive (manual)
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/daily_archive.py'
-      - '.github/workflows/daily-archive.yml'
-  schedule:
-    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
-
-concurrency:
-  group: daily-spidernet-archive
-  cancel-in-progress: false
 
 jobs:
   archive:
@@ -28,19 +17,18 @@ jobs:
           python-version: "3.12"
       - name: Install Internet Archive client
         run: pip install internetarchive
-      - name: Collect new URLs and upload daily delta
+      - name: Upload current daily delta
         env:
-          SPIDERNET_API: https://spidernet.araratavetisyan777999.workers.dev
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
           IA_COLLECTION: aweone
         run: python scripts/daily_archive.py
-      - name: Commit daily ledger and manifest
+      - name: Commit manifest
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ run/ link/
+          git add data/
           if ! git diff --cached --quiet; then
-            git commit -m "Archive daily SpiderNet URL delta"
+            git commit -m "Manually archive SpiderNet daily delta"
             git push
           fi
