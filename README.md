@@ -6,7 +6,7 @@ GitHub-backed URL index and daily public-web archive for SpiderNet. The crawler 
 
 - Workflow: `.github/workflows/spidernet-cycle.yml`
 - Runs every 2 hours (UTC cron `0 */2 * * *`; this is also every 2 hours in Yerevan, Armenia).
-- Each cycle crawls for up to 115 minutes, then commits its queue, deduplication ledger, crawl ledger, metrics and updated public index.
+- Each cycle crawls for up to 110 minutes, then commits its queue, deduplication ledger, crawl ledger, metrics and updated public index.
 - The 22:00 Yerevan cycle finishes near midnight and uploads the completed Yerevan calendar day's URL delta to Internet Archive at 00:00 Yerevan time (20:00 UTC).
 - GitHub may delay scheduled workflow starts during high load, so the midnight upload is best-effort around 00:00 rather than a hard real-time guarantee.
 
