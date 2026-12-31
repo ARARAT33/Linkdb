@@ -1,0 +1,36 @@
+# SpiderNet LinkDB
+
+Permanent, versioned URL archive for SpiderNet. This repository stores daily **new-link deltas**, a deduplication ledger, and upload manifests. It is separate from the crawler's temporary Cloudflare D1 queue and Backblaze B2 page-body staging area.
+
+## Data flow
+
+1. The daily GitHub Actions job reads SpiderNet's public `/api/links` endpoint.
+2. It normalizes URLs, removes duplicates, and compares them with `data/seen_urls.txt`.
+3. Only previously unseen URLs are written to `data/daily/YYYY-MM-DD.jsonl`.
+4. The daily delta is uploaded to the existing Internet Archive item `aweone`.
+5. The GitHub commit and manifest provide a versioned secondary copy.
+
+The job does not delete or overwrite older daily files. Re-running the same date is idempotent: it uploads only URLs not already in the ledger.
+
+## Required GitHub Actions secrets
+
+Set these in **Settings → Secrets and variables → Actions**:
+
+- `IA_ACCESS_KEY` — Internet Archive IAS3 access key.
+- `IA_SECRET_KEY` — Internet Archive IAS3 secret key.
+
+No credentials belong in this repository.
+
+## Target
+
+- SpiderNet API: https://spidernet.araratavetisyan777999.workers.dev
+- Internet Archive item: https://archive.org/details/aweone
+- Daily workflow: `.github/workflows/daily-archive.yml`
+
+Note: `/details/aweone` identifies an Internet Archive item. The workflow uploads files to that item; it does not assume that the item is itself a collection. If it is a collection identifier, Internet Archive must confirm it is a valid upload target and that the account has permission.
+
+## Deduplication
+
+The ledger uses normalized HTTP(S) URLs and SHA-256 hashes. URL normalization removes fragments and common tracking parameters, lowercases the host, removes default ports, and normalizes the root/trailing slash. It does not merge arbitrary query strings that may identify different pages.
+
+The crawler's own D1 unique constraints remain the first-line queue/index deduplicator; this repository is the long-term daily-export ledger.
