@@ -1,0 +1,18 @@
+{
+  "date_utc": "2026-12-31",
+  "format": "NDJSON compressed with gzip; concatenate parts in numeric order to reconstruct",
+  "records": 229,
+  "pages": 50,
+  "queued_urls": 179,
+  "uncompressed_sha256": "612ee4d8bd018756d535a8011691e072892ba3c7fda9a1b7c2d87fd1eb7a5c7f",
+  "compressed_bytes": 128192,
+  "parts": [
+    {
+      "file": "spidernet-full-2026-12-31.part001",
+      "bytes": 128192,
+      "sha256": "23ba18f36fa712bff9199eaf98f38d192a022ca821629ed307d9a4be4e191adc"
+    }
+  ],
+  "internet_archive_item": "spidernet-full-2026-12-31",
+  "collection": "aweone"
+}
