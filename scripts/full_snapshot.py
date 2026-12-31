@@ -6,9 +6,7 @@ import gzip
 import hashlib
 import json
 import os
-import shutil
 import sys
-import tempfile
 from pathlib import Path
 
 import requests
@@ -40,8 +38,8 @@ def main() -> int:
                 for line in response.iter_lines(decode_unicode=False):
                     if not line:
                         continue
-                    digest.update(line + b"\\n")
-                    compressed.write(line + b"\\n")
+                    digest.update(line + b"\n")
+                    compressed.write(line + b"\n")
                     row = json.loads(line)
                     records += 1
                     if row.get("type") == "page":
@@ -74,7 +72,7 @@ def main() -> int:
         "collection": COLLECTION,
     }
     manifest = folder / "manifest.json"
-    manifest.write_text(json.dumps(manifest_data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    manifest.write_text(json.dumps(manifest_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     index_entries = []
     for path in sorted(SNAPSHOTS.glob("*/manifest.json"), reverse=True):
         try:
@@ -82,7 +80,7 @@ def main() -> int:
             index_entries.append({"date": m["date_utc"], "folder": path.parent.name, "records": m["records"], "pages": m["pages"], "queued_urls": m["queued_urls"], "compressed_bytes": m["compressed_bytes"], "item": m["internet_archive_item"], "parts": len(m["parts"])})
         except (OSError, ValueError, KeyError, TypeError):
             continue
-    (SNAPSHOTS / "index.json").write_text(json.dumps({"generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(), "snapshots": index_entries}, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (SNAPSHOTS / "index.json").write_text(json.dumps({"generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(), "snapshots": index_entries}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     files = [str(folder / p["file"]) for p in parts] + [str(manifest)]
     item = f"spidernet-full-{date}"
     responses = upload(
