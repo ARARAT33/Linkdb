@@ -17,6 +17,9 @@ from internetarchive import upload
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 DAILY = DATA / "daily"
+RUN_DATA = ROOT / "run" / "data"
+FULL_DATA = ROOT / "link" / "data"
+FULL_FILE = FULL_DATA / "full.json"
 LEDGER = DATA / "seen_urls.txt"
 HASHES = DATA / "seen_hashes.txt"
 API = os.environ.get("SPIDERNET_API", "https://spidernet.araratavetisyan777999.workers.dev").rstrip("/")
@@ -75,7 +78,8 @@ def main() -> int:
     seen = read_lines(LEDGER)
     known_hashes = read_lines(HASHES)
     normalized = set()
-    for raw in fetch_all():
+    all_raw = fetch_all()
+    for raw in all_raw:
         url = normalize(raw)
         if url and url not in seen:
             normalized.add(url)
@@ -92,8 +96,58 @@ def main() -> int:
         digest = hashlib.sha256(url.encode("utf-8")).hexdigest()
         if digest not in known_hashes:
             records.append({"url": url, "url_sha256": digest, "discovered_date_utc": date, "source": "SpiderNet"})
+    # Keep an immutable result file for every GitHub Actions run.
+    RUN_DATA.mkdir(parents=True, exist_ok=True)
+    run_id = os.environ.get("GITHUB_RUN_ID") or dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    run_attempt = os.environ.get("GITHUB_RUN_ATTEMPT", "1")
+    run_file = RUN_DATA / f"{run_id}-{run_attempt}.jsonl"
+    with run_file.open("w", encoding="utf-8") as f:
+        for row in records:
+            f.write(json.dumps(row, ensure_ascii=False, sort_keys=True) + "\\n")
+
+    # Rebuild the public master index from the previous master, daily shards and live crawler API.
+    FULL_DATA.mkdir(parents=True, exist_ok=True)
+    full_by_url = {}
+    if FULL_FILE.exists():
+        try:
+            previous = json.loads(FULL_FILE.read_text(encoding="utf-8"))
+            for row in previous.get("urls", []):
+                if isinstance(row, dict) and row.get("url"):
+                    full_by_url[row["url"]] = row
+        except (OSError, ValueError, TypeError):
+            pass
+    for shard in sorted(DAILY.glob("*.jsonl")):
+        try:
+            for line in shard.read_text(encoding="utf-8").splitlines():
+                if line.strip():
+                    row = json.loads(line)
+                    if row.get("url"):
+                        full_by_url[row["url"]] = row
+        except (OSError, ValueError, TypeError):
+            continue
+    for raw in all_raw:
+        url = normalize(raw)
+        if url and url not in full_by_url:
+            full_by_url[url] = {
+                "url": url,
+                "url_sha256": hashlib.sha256(url.encode("utf-8")).hexdigest(),
+                "discovered_date_utc": date,
+                "source": "SpiderNet",
+            }
+    for row in records:
+        full_by_url[row["url"]] = row
+    full_rows = sorted(full_by_url.values(), key=lambda row: row.get("url", ""))
+    full_payload = {
+        "generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "total_urls": len(full_rows),
+        "urls": full_rows,
+    }
+    FULL_FILE.write_text(json.dumps(full_payload, ensure_ascii=False, separators=(",", ":")) + "\\n", encoding="utf-8")
+    print(f"Run result: {run_file.relative_to(ROOT)} ({len(records)} new URLs)")
+    print(f"Master index: {FULL_FILE.relative_to(ROOT)} ({len(full_rows)} total URLs)")
+
     if not records:
-        print("No new unique URLs today; nothing to upload.")
+        print("No new unique URLs in this run; master index refreshed.")
         return 0
     with delta.open("a", encoding="utf-8") as f:
         for row in records:
