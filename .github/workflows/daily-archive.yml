@@ -2,7 +2,7 @@ name: Daily SpiderNet archive
 
 on:
   schedule:
-    - cron: "17 1 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
