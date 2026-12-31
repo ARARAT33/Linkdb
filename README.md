@@ -4,13 +4,13 @@ Permanent, versioned URL archive for SpiderNet. This repository stores daily **n
 
 ## Data flow
 
-1. The daily GitHub Actions job reads SpiderNet's public `/api/links` endpoint.
+1. The GitHub Actions job checks SpiderNet's public `/api/links` endpoint every 15 minutes.
 2. It normalizes URLs, removes duplicates, and compares them with `data/seen_urls.txt`.
-3. Only previously unseen URLs are written to `data/daily/YYYY-MM-DD.jsonl`.
+3. Only previously unseen URLs are written to `data/daily/YYYY-MM-DD.jsonl`. `data/index.json` lists the dated files and URL counts so the SpiderNet website can read the archive directly from GitHub.
 4. The daily delta is uploaded as a separate dated Internet Archive item and assigned to the `aweone` collection.
-5. The GitHub commit and manifest provide a versioned secondary copy.
+5. The GitHub commit, daily manifest and index provide a versioned secondary copy. The same daily URL delta and manifest are uploaded to Internet Archive.
 
-The job does not delete or overwrite older daily files. Re-running the same date is idempotent: it uploads only URLs not already in the ledger.
+The job does not delete older daily files. It may append new records to the current day's JSONL file and refresh that day's manifest. Re-running is deduplicated by the URL ledger.
 
 ## Required GitHub Actions secrets
 
