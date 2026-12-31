@@ -181,8 +181,6 @@ def main():
             batch, queue = queue[:WORKERS * 3], queue[WORKERS * 3:]
             futures = [pool.submit(fetch_page, u, robots_cache) for u in batch]
             for future in cf.as_completed(futures):
-                if time.monotonic() >= deadline:
-                    break
                 row = future.result()
                 attempted += 1
                 url = row["url"]
