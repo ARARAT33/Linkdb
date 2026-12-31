@@ -1,60 +1,48 @@
 #!/usr/bin/env python3
-"""Upload the completed UTC-day SpiderNet URL delta to Internet Archive."""
+"""Create a ZIP of the complete data/c/links tree and upload it to Internet Archive."""
 from __future__ import annotations
 import datetime as dt
 import hashlib
 import json
 import os
 from pathlib import Path
+import zipfile
 from internetarchive import upload
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data"
-DAILY = DATA / "daily"
-COLLECTION = os.getenv("IA_COLLECTION", "aweone")
+ROOT=Path(__file__).resolve().parents[1]
+LINKS=ROOT/"data"/"c"/"links"
+MANIFESTS=ROOT/"data"/"archive-manifests"
+COLLECTION=os.getenv("IA_COLLECTION","aweone")
 
 def main():
-    access, secret = os.getenv("IA_ACCESS_KEY"), os.getenv("IA_SECRET_KEY")
-    if not access or not secret:
-        raise RuntimeError("Missing IA_ACCESS_KEY or IA_SECRET_KEY GitHub Actions secrets")
-    # At 20:00 UTC it is already 00:00 on the next date in Yerevan.
-    local_now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)
-    archive_date = (local_now.date() - dt.timedelta(days=1) if local_now.hour == 0 else local_now.date()).isoformat()
-    delta = DAILY / f"{archive_date}.jsonl"
-    if not delta.exists():
-        delta.write_text("", encoding="utf-8")
-    content = delta.read_bytes()
-    digest = hashlib.sha256(content).hexdigest()
-    count = sum(1 for x in content.splitlines() if x.strip())
-    manifest = DAILY / f"{archive_date}.manifest.json"
-    details = {
-        "date_yerevan": archive_date,
-        "finalized_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "new_unique_urls": count,
-        "file": delta.name,
-        "bytes": len(content),
-        "sha256": digest,
-        "archive_item": f"spidernet-links-{archive_date}",
-        "collection": COLLECTION,
-    }
-    manifest.write_text(json.dumps(details, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    item = f"spidernet-links-{archive_date}"
-    files = [str(manifest)]
-    if count:
-        files.insert(0, str(delta))
-    responses = upload(
-        item, files, access_key=access, secret_key=secret,
-        metadata={
-            "mediatype": "data", "collection": COLLECTION,
-            "title": f"SpiderNet daily URL archive — {archive_date}",
-            "description": f"Daily deduplicated URL discoveries. {count} new URLs. SHA-256: {digest}",
-            "creator": "SpiderNet", "subject": ["web crawl", "URL index", "web archive", "SpiderNet"],
-        }, retries=5, retries_sleep=30,
-    )
-    failures = [r for r in responses if not r.ok]
-    if failures:
-        raise RuntimeError("Internet Archive upload failed: " + "; ".join(f"{r.status_code} {r.text[:200]}" for r in failures))
-    print(f"Uploaded {count} URLs to https://archive.org/details/{item} (collection: {COLLECTION})")
+    access,secret=os.getenv("IA_ACCESS_KEY"),os.getenv("IA_SECRET_KEY")
+    if not access or not secret: raise RuntimeError("Missing IA_ACCESS_KEY or IA_SECRET_KEY GitHub Actions secrets")
+    if not LINKS.exists(): raise RuntimeError("data/c/links does not exist; refusing to upload an empty archive")
+    now=dt.datetime.now(dt.timezone.utc); date=now.date().isoformat()
+    item=f"spidernet-complete-links-{date}"
+    out=ROOT/f"spidernet-links-{date}.zip"
+    files=sorted(p for p in LINKS.rglob("*") if p.is_file())
+    if not files: raise RuntimeError("data/c/links is empty; refusing to upload an empty archive")
+    digest=hashlib.sha256(); total=0
+    with zipfile.ZipFile(out,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=6,allowZip64=True) as z:
+        for path in files:
+            arc=path.relative_to(ROOT).as_posix()
+            z.write(path,arc)
+    with out.open("rb") as f:
+        for chunk in iter(lambda:f.read(1024*1024),b""):
+            digest.update(chunk); total+=len(chunk)
+    details={"date_utc":date,"created_at_utc":now.isoformat(),"source_directory":"data/c/links","file":out.name,
+             "files_included":len(files),"zip_bytes":total,"zip_sha256":digest.hexdigest(),"archive_item":item,
+             "collection":COLLECTION,"scope":"complete data/c/links directory"}
+    MANIFESTS.mkdir(parents=True,exist_ok=True)
+    manifest=MANIFESTS/f"{date}.json"
+    manifest.write_text(json.dumps(details,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    responses=upload(item,[str(out),str(manifest)],access_key=access,secret_key=secret,
+        metadata={"mediatype":"data","collection":COLLECTION,"title":f"SpiderNet complete links snapshot — {date}",
+        "description":f"ZIP of the complete data/c/links directory. {len(files)} files. SHA-256: {digest.hexdigest()}",
+        "creator":"SpiderNet","subject":["web crawl","URL index","SpiderNet","JSONL"]},retries=5,retries_sleep=30)
+    failures=[r for r in responses if not r.ok]
+    if failures: raise RuntimeError("Internet Archive upload failed: "+"; ".join(f"{r.status_code} {r.text[:200]}" for r in failures))
+    print(f"Uploaded complete {LINKS} snapshot: {out.name}, {len(files)} files, {total} bytes")
 
-if __name__ == "__main__":
-    main()
+if __name__=="__main__": main()
