@@ -1,6 +1,11 @@
 name: Daily SpiderNet archive
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/daily_archive.py'
+      - '.github/workflows/daily-archive.yml'
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
