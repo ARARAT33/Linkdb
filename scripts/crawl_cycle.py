@@ -119,18 +119,32 @@ def write_run_parts(run_dir, rows):
     return parts
 
 def migrate_legacy():
-    """Preserve the existing master index by splitting it into the first c/links dataset."""
-    if not FULL.exists(): return None
+    """Preserve old master and prior JSONL crawl data inside the new per-run tree."""
     marker=LINKS/"legacy-migration.done"
     if marker.exists(): return None
-    payload=json.loads(FULL.read_text(encoding="utf-8"))
-    rows=[x for x in payload.get("urls",[]) if isinstance(x,dict) and x.get("url")]
+    collected={}
+    if FULL.exists():
+        payload=json.loads(FULL.read_text(encoding="utf-8"))
+        for row in payload.get("urls",[]):
+            if isinstance(row,dict) and row.get("url"): collected[row["url"]]=row
+    for folder in (DATA/"daily",ROOT/"run"/"data"):
+        if folder.exists():
+            for path in sorted(folder.glob("*.jsonl")):
+                with path.open("r",encoding="utf-8",errors="replace") as stream:
+                    for line in stream:
+                        try:
+                            row=json.loads(line)
+                            if isinstance(row,dict) and row.get("url"): collected.setdefault(row["url"],row)
+                        except json.JSONDecodeError:
+                            continue
+    if not collected and not FULL.exists(): return None
+    rows=sorted(collected.values(),key=lambda x:x["url"])
     run_dir=LINKS/"legacy-before-chunking"
     parts=write_run_parts(run_dir,rows)
-    marker.write_text(json.dumps({"source":"link/data/full.json","records":len(rows),"parts":parts},indent=2)+"\n",encoding="utf-8")
-    FULL.unlink()
-    print(f"Migrated legacy master index: {len(rows)} records into {len(parts)} parts",flush=True)
-    return parts
+    marker.write_text(json.dumps({"source":["link/data/full.json","data/daily/*.jsonl","run/data/*.jsonl"],"records":len(rows),"parts":parts},indent=2)+"\n",encoding="utf-8")
+    if FULL.exists(): FULL.unlink()
+    print(f"Migrated legacy data: {len(rows)} unique records into {len(parts)} parts",flush=True)
+    return {"parts":parts,"records":len(rows)}
 
 def main():
     DATA.mkdir(exist_ok=True); LINKS.mkdir(parents=True,exist_ok=True)
