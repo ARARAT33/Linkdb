@@ -20,7 +20,7 @@ DAILY = DATA / "daily"
 LEDGER = DATA / "seen_urls.txt"
 HASHES = DATA / "seen_hashes.txt"
 API = os.environ.get("SPIDERNET_API", "https://spidernet.araratavetisyan777999.workers.dev").rstrip("/")
-IA_ID = os.environ.get("IA_IDENTIFIER", "aweone")
+IA_COLLECTION = os.environ.get("IA_COLLECTION", "aweone")
 TRACKING = {"fbclid", "gclid", "dclid", "mc_cid", "mc_eid", "ref_src"}
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "SpiderNet-LinkDB-Archive/1.0 (+https://github.com/ARARAT33/Linkdb)"})
@@ -109,23 +109,32 @@ def main() -> int:
         "file": delta.name,
         "bytes": len(content),
         "sha256": hashlib.sha256(content).hexdigest(),
-        "archive_item": IA_ID,
+        "archive_item": f"spidernet-links-{date}",
+        "collection": IA_COLLECTION,
     }
     manifest.write_text(json.dumps(manifest_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     # Upload only the daily delta and its manifest to the existing Internet Archive item.
+    daily_item = f"spidernet-links-{date}"
     responses = upload(
-        IA_ID,
+        daily_item,
         [str(delta), str(manifest)],
         access_key=access,
         secret_key=secret,
-        metadata={"mediatype": "data"},
+        metadata={
+            "mediatype": "data",
+            "collection": IA_COLLECTION,
+            "title": f"SpiderNet newly discovered URLs — {date}",
+            "description": f"Daily deduplicated URL delta from SpiderNet. {len(records)} unique URLs. SHA-256: {manifest_data['sha256']}",
+            "creator": "SpiderNet",
+            "subject": ["web crawl", "URL index", "web archive", "SpiderNet"],
+        },
         retries=5,
         retries_sleep=30,
     )
     failures = [r for r in responses if not r.ok]
     if failures:
         raise RuntimeError("Internet Archive upload failed: " + "; ".join(f"{r.status_code} {r.text[:200]}" for r in failures))
-    print(f"Uploaded {len(records)} unique URLs to https://archive.org/details/{IA_ID}")
+    print(f"Uploaded {len(records)} unique URLs to https://archive.org/details/{daily_item} (collection: {IA_COLLECTION})")
     print(f"Daily delta SHA-256: {manifest_data['sha256']}")
     return 0
 
