@@ -89,7 +89,7 @@ def write_set(path: Path, values: set[str]):
 def seed_urls(existing: dict[str, dict]) -> list[str]:
     seeds = set(existing)
     # Add a broad starter set from the public Tranco top-sites list on first runs.
-    if not SEEN.exists() or SEEN.stat().st_size < 100:
+    if not CRAWLED.exists() or CRAWLED.stat().st_size < 100:
         try:
             r = requests.get("https://tranco-list.eu/top-1m.csv.zip", headers={"User-Agent": UA}, timeout=45)
             r.raise_for_status()
@@ -143,7 +143,10 @@ def fetch_page(url: str, robots_cache: dict[str, RobotFileParser]):
             if wait > 0:
                 time.sleep(wait)
             HOST_LAST_REQUEST[origin] = time.monotonic()
-            response = requests.get(url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml"}, timeout=(8, 18), allow_redirects=True, stream=True)
+            response = requests.get(url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml"}, timeout=(8, 18), allow_redirects=False, stream=True)
+        if 300 <= response.status_code < 400:
+            target = normalize(response.headers.get("location", ""), url)
+            return {"url": url, "redirect": True, "links": [target] if target else []}
         if response.status_code >= 400:
             return {"url": url, "error": f"HTTP {response.status_code}", "links": []}
         if "text/html" not in response.headers.get("content-type", "").lower() and "xhtml" not in response.headers.get("content-type", "").lower():
