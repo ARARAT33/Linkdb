@@ -33,7 +33,7 @@ jobs:
       - name: Crawl public web for this two-hour cycle
         id: crawl
         env:
-          CRAWL_SECONDS: "6900"
+          CRAWL_SECONDS: "6600"
           CRAWL_WORKERS: "8"
         run: python scripts/crawl_cycle.py
       - name: Commit crawler state and public index
