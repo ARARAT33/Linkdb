@@ -1,6 +1,11 @@
 name: SpiderNet full snapshot to GitHub and Internet Archive
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/full-snapshot.yml'
+      - 'scripts/full_snapshot.py'
   schedule:
     - cron: "23 2 * * *"
   workflow_dispatch:
