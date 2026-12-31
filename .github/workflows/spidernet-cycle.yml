@@ -1,0 +1,61 @@
+name: SpiderNet two-hour crawl cycles
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: spidernet-two-hour-crawler
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout Linkdb
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install archive client
+        run: pip install requests internetarchive
+      - name: Crawl public web for this two-hour cycle
+        env:
+          CRAWL_SECONDS: "6900"
+          CRAWL_WORKERS: "8"
+        run: python scripts/crawl_cycle.py
+      - name: Commit crawler state and public index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ link/data/full.json
+          if ! git diff --cached --quiet; then
+            git commit -m "SpiderNet crawl cycle: update URL index"
+            git push
+          fi
+      - name: Upload daily archive to Internet Archive at 00:00 Yerevan
+        if: github.event_name == 'schedule' && github.event.schedule == '0 */2 * * *' && steps.crawl.outcome == 'success' && github.event.repository != null
+        env:
+          IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+          IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+          IA_COLLECTION: aweone
+        run: |
+          HOUR="$(date -u +%H)"
+          if [ "$HOUR" = "18" ]; then
+            python scripts/daily_archive.py
+            git add data/
+            if ! git diff --cached --quiet; then
+              git commit -m "Finalize daily SpiderNet archive"
+              git push
+            fi
+          else
+            echo "Not the 00:00 Yerevan final cycle (current UTC hour: $HOUR); skipping IA upload."
+          fi
