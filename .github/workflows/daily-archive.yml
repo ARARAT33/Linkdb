@@ -1,34 +1,44 @@
-name: Daily SpiderNet archive (manual)
+name: SpiderNet daily complete links ZIP
 
 on:
+  schedule:
+    - cron: "0 8 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: spidernet-daily-complete-archive
+  cancel-in-progress: false
+
 jobs:
   archive:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout Linkdb
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install Internet Archive client
+      - name: Install archive client
         run: pip install internetarchive
-      - name: Upload current daily delta
+      - name: ZIP and upload the complete data/c/links directory
         env:
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
           IA_COLLECTION: aweone
         run: python scripts/daily_archive.py
-      - name: Commit manifest
+      - name: Commit archive manifest
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add data/archive-manifests/
           if ! git diff --cached --quiet; then
-            git commit -m "Manually archive SpiderNet daily delta"
+            git commit -m "Record SpiderNet complete links archive"
             git push
           fi
