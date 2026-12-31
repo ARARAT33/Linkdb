@@ -173,10 +173,10 @@ def main():
     index_path=DATA/"index.json"
     try: index=json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {}
     except Exception: index={}
-    runs=index.get("runs",[])\n    if migrated:\n        runs.append({"run_id":"legacy-before-chunking","date_utc":"2027-01-01","new_urls":sum(1 for _ in []) if False else None,"parts":migrated,"source":"migrated link/data/full.json"})\n    runs.append(manifest)
+    runs=index.get("runs",[])\n    if migrated:\n        runs.append({"run_id":"legacy-before-chunking","date_utc":"2027-01-01","new_urls":migrated["records"],"parts":migrated["parts"],"source":"migrated link/data/full.json"})\n    runs.append(manifest)
     index={"format":"spidernet-jsonl-parts-v1","updated_at_utc":manifest["generated_at_utc"],"storage":"data/c/links/","runs":runs}
     index_path.write_text(json.dumps(index,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    summary={**manifest,"migrated_legacy_parts":migrated or []}
+    summary={**manifest,"migrated_legacy_parts":(migrated or {}).get("parts",[])}
     (DATA/"last_crawl.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Cycle finished: attempted={attempted} successful_html={succeeded} new_urls={len(rows)} parts={len(parts)} pending={len(queue)}",flush=True)
 
