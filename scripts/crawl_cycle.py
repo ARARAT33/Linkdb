@@ -187,12 +187,25 @@ def main():
         queue = [x for x in seed_urls(old) if x not in crawled]
     if not queue:
         raise RuntimeError("No crawl seeds available")
-    today = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    utc_today = now_utc.date().isoformat()
+    today = (now_utc + dt.timedelta(hours=4)).date().isoformat()
     delta_path = DAILY / f"{today}.jsonl"
     new_rows = {}
+    for seed in queue:
+        if seed not in seen:
+            seen.add(seed)
+            new_rows[seed] = {
+                "url": seed,
+                "url_sha256": hashlib.sha256(seed.encode()).hexdigest(),
+                "discovered_date_utc": utc_today,
+                "discovered_date_yerevan": today,
+                "source": "Tranco seed / SpiderNet",
+            }
     robots_cache = {}
     deadline = time.monotonic() + BUDGET
-    attempted = succeeded = discovered = 0
+    attempted = succeeded = 0
+    discovered = len(new_rows)
     print(f"Starting crawl: queue={len(queue)} workers={WORKERS} budget={BUDGET}s", flush=True)
     with cf.ThreadPoolExecutor(max_workers=WORKERS) as pool:
         while queue and time.monotonic() < deadline:
@@ -214,14 +227,16 @@ def main():
                         new_rows[link] = {
                             "url": link,
                             "url_sha256": hashlib.sha256(link.encode()).hexdigest(),
-                            "discovered_date_utc": today,
+                            "discovered_date_utc": utc_today,
+                            "discovered_date_yerevan": today,
                             "source": "SpiderNet GitHub Actions",
                         }
                 if url not in old:
                     old[url] = {
                         "url": url,
                         "url_sha256": hashlib.sha256(url.encode()).hexdigest(),
-                        "discovered_date_utc": today,
+                        "discovered_date_utc": utc_today,
+                        "discovered_date_yerevan": today,
                         "source": "SpiderNet GitHub Actions",
                         "domain": row.get("domain", ""),
                         "title": row.get("title", ""),
@@ -250,7 +265,7 @@ def main():
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Cycle finished: attempted={attempted} successful_html={succeeded} newly_discovered={len(new_rows)} pending_queue={len(queue)} total_index={len(full_rows)}", flush=True)
     summary = {
-        "date_utc": today, "generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "date_yerevan": today, "generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
         "attempted": attempted, "successful_html": succeeded, "new_urls": len(new_rows),
         "pending_queue": len(queue), "total_urls": len(full_rows)
     }
