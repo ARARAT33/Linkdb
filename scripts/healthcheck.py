@@ -6,7 +6,8 @@ import argparse
 import json
 import os
 from pathlib import Path
-import sys
+import re
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -24,6 +25,59 @@ def atomic_json(path: Path, value: object) -> None:
 def load_json(path: Path):
     with path.open("r", encoding="utf-8") as stream:
         return json.load(stream)
+
+
+def valid_url_line(value: str) -> bool:
+    if not value or any(character.isspace() for character in value):
+        return False
+    try:
+        parsed = urlsplit(value)
+        return (
+            parsed.scheme in {"http", "https"}
+            and bool(parsed.hostname)
+            and parsed.username is None
+            and parsed.password is None
+            and parsed.port is not None or (
+                parsed.scheme in {"http", "https"}
+                and bool(parsed.hostname)
+                and parsed.username is None
+                and parsed.password is None
+            )
+        )
+    except ValueError:
+        return False
+
+
+def validate_ledger(path: Path, kind: str, repair: bool, errors: list, repaired: list) -> None:
+    if not path.exists():
+        return
+    valid_lines = []
+    invalid = 0
+    for raw in path.read_text(encoding="utf-8", errors="replace").splitlines():
+        value = raw.strip()
+        if kind == "url":
+            valid = valid_url_line(value)
+        else:
+            valid = bool(re.fullmatch(r"[0-9a-fA-F]{64}", value))
+        if valid:
+            valid_lines.append(value)
+        else:
+            invalid += 1
+    if not invalid:
+        return
+    relative = path.relative_to(ROOT)
+    if repair:
+        atomic_text(path, "".join(value + "\\n" for value in valid_lines))
+        repaired.append(f"Removed {invalid} malformed line(s) from {relative}; valid entries preserved")
+    else:
+        errors.append(f"{relative} contains {invalid} malformed line(s)")
+
+
+def atomic_text(path: Path, content: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp = path.with_name(path.name + ".tmp")
+    temp.write_text(content, encoding="utf-8")
+    os.replace(temp, path)
 
 
 def rebuild_index() -> dict:
@@ -108,8 +162,13 @@ def main() -> int:
                 elif target.stat().st_size == 0:
                     errors.append(f"Empty indexed part: {relative}")
 
-    # Validate records without rewriting or deleting any crawl data.
-    for path in sorted(LINKS.rglob("*.jsonl")):
+    # Repair only malformed ledger lines; valid URLs and hashes are preserved.
+    for filename in ("crawl_queue.txt", "seen_urls.txt", "crawled_urls.txt"):
+        validate_ledger(DATA / filename, "url", args.repair, errors, repaired)
+    validate_ledger(DATA / "seen_hashes.txt", "hash", args.repair, errors, repaired)
+
+    # Validate every JSONL record in the data tree without rewriting records.
+    for path in sorted(DATA.rglob("*.jsonl")):
         try:
             with path.open("r", encoding="utf-8") as stream:
                 for line_number, line in enumerate(stream, 1):
