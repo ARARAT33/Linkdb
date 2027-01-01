@@ -1,0 +1,59 @@
+name: SpiderNet 1-minute test crawl
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: spidernet-one-minute-test
+  cancel-in-progress: false
+
+jobs:
+  crawl-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout Linkdb
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install crawler dependencies
+        run: python -m pip install --disable-pip-version-check --retries 3 --timeout 20 requests
+      - name: Check and safely repair repository metadata
+        run: python scripts/healthcheck.py --repair
+      - name: Crawl public web for 60 seconds
+        env:
+          CRAWL_SECONDS: "60"
+          CRAWL_WORKERS: "8"
+        run: python scripts/crawl_cycle.py
+      - name: Validate crawl output
+        run: python scripts/healthcheck.py --repair
+      - name: Commit test crawl data and crawler state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/
+          if ! git diff --cached --quiet; then
+            git commit -m "SpiderNet one-minute test crawl"
+            for attempt in 1 2 3 4 5; do
+              if git push origin "HEAD:$GITHUB_REF_NAME"; then
+                exit 0
+              fi
+              echo "Push attempt $attempt failed; rebasing on latest remote branch."
+              git fetch origin "+refs/heads/$GITHUB_REF_NAME:refs/remotes/origin/$GITHUB_REF_NAME"
+              if ! git rebase "origin/$GITHUB_REF_NAME"; then
+                git rebase --abort || true
+                echo "Rebase conflict: refusing to overwrite remote crawl data."
+                exit 1
+              fi
+              sleep $((attempt * 3))
+            done
+            echo "Push failed after five safe retries."
+            exit 1
+          fi
