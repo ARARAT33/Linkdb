@@ -178,6 +178,7 @@ def main():
     run_dir.mkdir(parents=True, exist_ok=True)
     live_candidates_path = run_dir / "save-now-candidates.jsonl"
     live_candidates_path.write_text("", encoding="utf-8")
+    live_candidate_seen = set()
     new_rows={}
     for seed in queue:
         if seed not in seen:
@@ -202,11 +203,17 @@ def main():
                     if link not in seen:
                         seen.add(link); queue.append(link)
                         new_rows[link]={"url":link,"url_sha256":hashlib.sha256(link.encode()).hexdigest(),"discovered_at_utc":now.isoformat(),"source":"SpiderNet crawl"}
+                        if link not in live_candidate_seen:
+                            with live_candidates_path.open("a", encoding="utf-8") as live_file:
+                                live_file.write(json.dumps({"url": link}, ensure_ascii=False) + "\n")
+                                live_file.flush()
+                            live_candidate_seen.add(link)
                 new_rows[url]={"url":url,"url_sha256":hashlib.sha256(url.encode()).hexdigest(),"discovered_at_utc":now.isoformat(),"source":"SpiderNet crawl","domain":row.get("domain",""),"title":row.get("title",""),"description":row.get("description","")}
-                if row.get("domain") and row.get("status_code"):
+                if row.get("domain") and row.get("status_code") and url not in live_candidate_seen:
                     with live_candidates_path.open("a", encoding="utf-8") as live_file:
                         live_file.write(json.dumps({"url": url}, ensure_ascii=False) + "\n")
                         live_file.flush()
+                    live_candidate_seen.add(url)
                 if attempted%100==0: print(f"Progress fetched={attempted} html={succeeded} new={len(new_rows)} pending={len(queue)}",flush=True)
     queue.extend(sorted(retry_later))
     rows=sorted(new_rows.values(),key=lambda x:x["url"])
