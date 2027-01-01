@@ -1,6 +1,6 @@
 {
   "format": "spidernet-jsonl-parts-v1",
-  "updated_at_utc": "2027-01-01T07:55:07.827083+00:00",
+  "updated_at_utc": "2027-01-01T20:56:27.878382+00:00",
   "storage": "data/c/links/",
   "runs": [
     {
@@ -23,6 +23,18 @@
       "pending_queue": 381874,
       "parts": [
         "data/c/links/53098198404-1/part-0001.jsonl"
+      ]
+    },
+    {
+      "run_id": "53198293376-1",
+      "date_utc": "2027-01-01",
+      "generated_at_utc": "2027-01-01T20:56:27.878382+00:00",
+      "attempted": 120,
+      "successful_html": 92,
+      "new_urls": 1424,
+      "pending_queue": 382803,
+      "parts": [
+        "data/c/links/53198293376-1/part-0001.jsonl"
       ]
     }
   ]
