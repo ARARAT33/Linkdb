@@ -221,7 +221,7 @@ def main() -> int:
                             if "legacy-before-chunking" in path.parts:
                                 preserved_legacy_bad_urls += 1
                             elif args.repair:
-                                candidate = quote(row["url"], safe=":/?#[]@!safe=":/?#[]@!()*+,;=%"'()*+,;=%")
+                                candidate = quote(row["url"], safe=':/?#[]@!$&()*+,;=%')
                                 if valid_url_line(candidate):
                                     row["url"] = candidate
                                     if row.get("url_sha256"):
