@@ -173,6 +173,8 @@ def main():
                     time.sleep(60)
                     break
                 elif status in {"error", "failed"}:
+                    # Defer transient/failed captures to a later two-hour cycle; do not loop on one URL now.
+                    recorded.add(url)
                     queue.append(url)
                     queued.add(url)
                 attempted += 1
