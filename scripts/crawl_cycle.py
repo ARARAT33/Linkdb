@@ -94,9 +94,9 @@ def fetch_page(url, cache):
             if wait>0:
                 time.sleep(wait)
             # Keep the lock until the request starts and response headers arrive.
+            HOST_LAST[origin]=time.monotonic()
             response=requests.get(url,headers={"User-Agent":UA,"Accept":"text/html,application/xhtml+xml"},
                                   timeout=(8,18),allow_redirects=False,stream=True)
-            HOST_LAST[origin]=time.monotonic()
         with response:
             if 300<=response.status_code<400:
                 target=normalize(response.headers.get("location",""),url)
