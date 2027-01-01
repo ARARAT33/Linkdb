@@ -1524,6 +1524,7 @@ https://ameblo.jp/seri1/entry-12988988860.html
 https://ameblo.jp/setsukodiary-mama/entry-12941417375.html
 https://ameblo.jp/shibameron/entry-12972700972.html
 https://ameblo.jp/shiropig/
+https://ameblo.jp/shiropig/entry-12988132135.html
 https://ameblo.jp/shiropig/entry-12988470714.html
 https://ameblo.jp/shiropig/entry-12989002804.html
 https://ameblo.jp/shiropig/imagelist.html
@@ -1606,6 +1607,7 @@ https://amember.ameba.jp/amemberRequest.do?oAid=yukirichi119
 https://amemv.com/
 https://ami.wikipedia.org/w/index.php?action=history&title=Sa%E2%80%99ayayaw_pising_no_tyin-naw
 https://ami.wikipedia.org/w/index.php?action=info&title=Sa%E2%80%99ayayaw_pising_no_tyin-naw
+https://ami.wikipedia.org/w/index.php?bookcmd=book_creator&referer=Kasasowal%3ASa%E2%80%99ayayaw+pising+no+tyin-naw&title=Kasi%E2%80%99iked%3A%E6%9B%B8%E7%B1%8D
 https://ami.wikipedia.org/w/index.php?oldid=43760&title=Maysang
 https://ami.wikipedia.org/w/index.php?returnto=Kurgyzstan&title=Kasi%E2%80%99iked%3A%E4%BD%BF%E7%94%A8%E8%80%85%E7%99%BB%E5%85%A5
 https://ami.wikipedia.org/w/index.php?title=Kasasiwasiw%3AKawakawasan_ratoh&veaction=edit
@@ -2163,6 +2165,7 @@ https://ar.wikinews.org/w/index.php?bookcmd=book_creator&referer=%D8%A7%D9%84%D8
 https://ar.wikinews.org/w/index.php?from=%D8%AE&title=%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%3A%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85
 https://ar.wikinews.org/w/index.php?id=257293&page=%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9&title=%D8%AE%D8%A7%D8%B5%3A%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF&wpFormIdentifier=titleform
 https://ar.wikinews.org/w/index.php?title=%D8%AE%D8%A7%D8%B5%3A%D8%AA%D9%82%D8%B5%D9%8A%D8%B1_%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1&url=https%3A%2F%2Far.wikinews.org%2Fwiki%2F%25D8%25A7%25D9%2584%25D8%25B5%25D9%2581%25D8%25AD%25D8%25A9_%25D8%25A7%25D9%2584%25D8%25B1%25D8%25A6%25D9%258A%25D8%25B3%25D9%258A%25D8%25A9
+https://ar.wikinews.org/w/index.php?title=%D9%88%D9%8A%D9%83%D9%8A_%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%3A%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%AE%D8%A8%D8%B1&useparsoid=0
 https://ar.wikinews.org/wiki/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9
 https://ar.wikinews.org/wiki/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9:%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7
 https://ar.wikinews.org/wiki/%D8%A8%D9%88%D8%A7%D8%A8%D8%A9:%D8%A3%D9%88%D9%82%D9%8A%D8%A7%D9%86%D9%88%D8%B3%D9%8A%D8%A7
@@ -2635,6 +2638,7 @@ https://arxiv.org/abs/2612.48627
 https://arxiv.org/abs/2612.48629
 https://arxiv.org/abs/2612.48629v1
 https://arxiv.org/abs/2612.48659
+https://arxiv.org/abs/2612.48659v1
 https://arxiv.org/abs/2612.48694
 https://arxiv.org/abs/2612.48708v1
 https://arxiv.org/abs/2612.48755
@@ -2788,6 +2792,7 @@ https://arxiv.org/format/2612.49082
 https://arxiv.org/format/2612.49107
 https://arxiv.org/format/2612.49144
 https://arxiv.org/format/2612.49145
+https://arxiv.org/format/gr-qc/9301008
 https://arxiv.org/html/2612.00034v1
 https://arxiv.org/html/2612.00137v1
 https://arxiv.org/html/2612.01432v1
@@ -2904,6 +2909,7 @@ https://arxiv.org/list/astro-ph.SR/recent
 https://arxiv.org/list/astro-ph.SR/recent?show=50&skip=50
 https://arxiv.org/list/astro-ph/1993-09?skip=0
 https://arxiv.org/list/astro-ph/2000-04?skip=400
+https://arxiv.org/list/astro-ph/2000-05?skip=0
 https://arxiv.org/list/astro-ph/2000-06?skip=400
 https://arxiv.org/list/astro-ph/2000-07?skip=200
 https://arxiv.org/list/astro-ph/2000-07?skip=400
@@ -3039,6 +3045,7 @@ https://arxiv.org/list/hep-ex/2008-12?skip=0
 https://arxiv.org/list/hep-ex/2013-03
 https://arxiv.org/list/hep-ex/2013-06?skip=100
 https://arxiv.org/list/hep-ex/2014-05?skip=100
+https://arxiv.org/list/hep-ex/2014-07
 https://arxiv.org/list/hep-ex/2017-05
 https://arxiv.org/list/hep-ex/2017-05?skip=100
 https://arxiv.org/list/hep-ex/2017-06
@@ -3122,6 +3129,7 @@ https://arxiv.org/list/hep-th/2014-09?skip=300
 https://arxiv.org/list/hep-th/2014-10
 https://arxiv.org/list/hep-th/2017-02?skip=0
 https://arxiv.org/list/hep-th/2017-02?skip=200
+https://arxiv.org/list/hep-th/2017-02?skip=300
 https://arxiv.org/list/hep-th/2017-02?skip=400
 https://arxiv.org/list/hep-th/2017-06?skip=100
 https://arxiv.org/list/hep-th/2017-06?skip=200
@@ -3172,6 +3180,7 @@ https://arxiv.org/list/math-ph/2021-02?skip=100
 https://arxiv.org/list/math-ph/2021-05
 https://arxiv.org/list/math-ph/2021-09
 https://arxiv.org/list/math-ph/2021-11?skip=100
+https://arxiv.org/list/math-ph/2023-06?skip=300
 https://arxiv.org/list/math-ph/2024-03?skip=0
 https://arxiv.org/list/math-ph/2024-06?skip=0
 https://arxiv.org/list/math-ph/2024-11?skip=400
@@ -3429,6 +3438,7 @@ https://arxiv.org/pdf/2612.49135
 https://arxiv.org/pdf/2612.49136
 https://arxiv.org/pdf/2612.49142
 https://arxiv.org/pdf/2612.49144
+https://arxiv.org/pdf/hep-ph/9904409
 https://arxiv.org/prevnext?context=cond-mat.mes-hall&function=next&id=2612.47234
 https://arxiv.org/prevnext?context=cond-mat.mtrl-sci&function=next&id=2612.48995
 https://arxiv.org/prevnext?context=hep-th&function=next&id=2612.49144
@@ -3653,6 +3663,7 @@ https://arxiv.org/search/hep-ex?query=BESIII+Collaboration&searchtype=author
 https://arxiv.org/search/hep-ex?query=Belov%2C+V&searchtype=author
 https://arxiv.org/search/hep-ex?query=Bystryakov%2C+A&searchtype=author
 https://arxiv.org/search/hep-ex?query=Evseev%2C+S&searchtype=author
+https://arxiv.org/search/hep-ex?query=Ford%2C+R+J&searchtype=author
 https://arxiv.org/search/hep-ex?query=Hicheur%2C+A&searchtype=author
 https://arxiv.org/search/hep-ex?query=Kazartsev%2C+S&searchtype=author
 https://arxiv.org/search/hep-ex?query=Khushvaktov%2C+J&searchtype=author
@@ -3815,6 +3826,7 @@ https://arxiv.org/search/physics?query=Zaccari%2C+D+G&searchtype=author
 https://arxiv.org/search/physics?query=Zaccaria%2C+C&searchtype=author
 https://arxiv.org/search/q-bio?query=Fontanari%2C+J+F&searchtype=author
 https://arxiv.org/search/q-bio?query=de+Espan%C3%A9s%2C+P+M&searchtype=author
+https://arxiv.org/search/quant-ph?query=Cornelius%2C+J&searchtype=author
 https://arxiv.org/search/quant-ph?query=Felicetti%2C+S&searchtype=author
 https://arxiv.org/search/quant-ph?query=Qiao%2C+Z&searchtype=author
 https://arxiv.org/search/quant-ph?query=Sha%2C+W+E+I&searchtype=author
@@ -5016,6 +5028,7 @@ https://az.wikibooks.org/wiki/K%C3%B6m%C9%99k:Kitab_yarat
 https://az.wikibooks.org/wiki/Vikikitab:K%C3%B6m%C9%99k
 https://az.wikibooks.org/wiki/w:
 https://az.wikipedia.org/
+https://az.wikipedia.org/w/index.php?action=edit&redlink=1&title=M%C3%BCzakir%C9%99%3AT%C3%BCrkp%C9%99r%C9%99stlik
 https://az.wikipedia.org/w/index.php?action=edit&section=1&title=T%C3%BCrkp%C9%99r%C9%99stlik
 https://az.wikipedia.org/w/index.php?action=edit&section=T-1&title=Vikipediya%3AM%C3%B6vzulu_ay%2FSiyah%C4%B1
 https://az.wikipedia.org/w/index.php?action=edit&title=Ana_s%C9%99hif%C9%99
@@ -5062,6 +5075,7 @@ https://az.wikipedia.org/w/index.php?returnto=T%C3%BCrk+xalqlar%C4%B1&title=X%C3
 https://az.wikipedia.org/w/index.php?returnto=T%C3%BCrk+xalqlar%C4%B1&title=X%C3%BCsusi%3AHesabYarat
 https://az.wikipedia.org/w/index.php?returnto=T%C3%BCrkiy%C9%99+m%C9%99d%C9%99niyy%C9%99ti&title=X%C3%BCsusi%3AHesabYarat
 https://az.wikipedia.org/w/index.php?returnto=Vikipediya%3AK%C9%99nd+meydan%C4%B1&title=X%C3%BCsusi%3ADaxilOl
+https://az.wikipedia.org/w/index.php?returnto=Vikipediya%3AM%C9%99qal%C9%99+sehrbaz%C4%B1&title=X%C3%BCsusi%3ADaxilOl
 https://az.wikipedia.org/w/index.php?returnto=Vikipediya%3AQaydalar%C4%B1n+siyah%C4%B1s%C4%B1&title=X%C3%BCsusi%3ADaxilOl
 https://az.wikipedia.org/w/index.php?returnto=Vikipediya%3ASe%C3%A7ilmi%C5%9F+siyah%C4%B1lar&title=X%C3%BCsusi%3ADaxilOl
 https://az.wikipedia.org/w/index.php?returnto=Vikipediya%3AYard%C4%B1m+masas%C4%B1&title=X%C3%BCsusi%3ADaxilOl
@@ -5393,6 +5407,7 @@ https://ba.wikipedia.org/w/index.php?returnto=%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%
 https://ba.wikipedia.org/w/index.php?returnto=%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%3A%D0%90%D2%93%D1%8B%D0%BC%D0%B4%D0%B0%D2%93%D1%8B+%D0%B2%D0%B0%D2%A1%D0%B8%D2%93%D0%B0%D0%BB%D0%B0%D1%80%2F%D0%91%D0%B0%D1%88%D0%B2%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4%D0%B0%D0%BB%D0%B0%D1%80%D1%8B&title=%D0%9C%D0%B0%D1%85%D1%81%D1%83%D1%81%3A%D0%A2%D0%B0%D0%BD%D1%8B%D0%BB%D1%8B%D1%83
 https://ba.wikipedia.org/w/index.php?returnto=%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%3A%D0%91%D0%B0%D1%88%D2%A1%D0%BE%D1%80%D1%82%D0%BE%D1%81%D1%82%D0%B0%D0%BD&title=%D0%9C%D0%B0%D1%85%D1%81%D1%83%D1%81%3A%D0%98%D2%AB%D3%99%D0%BF_%D1%8F%D2%99%D1%8B%D1%83%D1%8B_%D1%8F%D2%BB%D0%B0%D1%83
 https://ba.wikipedia.org/w/index.php?returnto=%D0%AD%D0%B3%D0%B5%D0%B9+%D0%B4%D0%B8%D2%A3%D0%B3%D0%B5%D2%99%D0%B5&title=%D0%9C%D0%B0%D1%85%D1%81%D1%83%D1%81%3A%D0%98%D2%AB%D3%99%D0%BF_%D1%8F%D2%99%D1%8B%D1%83%D1%8B_%D1%8F%D2%BB%D0%B0%D1%83
+https://ba.wikipedia.org/w/index.php?returnto=%D0%AD%D0%B3%D0%B5%D0%B9+%D0%B4%D0%B8%D2%A3%D0%B3%D0%B5%D2%99%D0%B5&title=%D0%9C%D0%B0%D1%85%D1%81%D1%83%D1%81%3A%D0%A2%D0%B0%D0%BD%D1%8B%D0%BB%D1%8B%D1%83
 https://ba.wikipedia.org/w/index.php?title=%D0%9C%D0%B0%D1%85%D1%81%D1%83%D1%81%3AUrlShortener&url=https%3A%2F%2Fba.wikipedia.org%2Fwiki%2F%25D0%2591%25D0%25B0%25D1%2588_%25D0%25B1%25D0%25B8%25D1%2582
 https://ba.wikipedia.org/wiki/%D0%90%D0%B7%D0%B8%D1%8F
 https://ba.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81_%D0%A4%D0%B5%D1%80%D0%B3%D1%8E%D1%81%D0%BE%D0%BD
@@ -5783,6 +5798,7 @@ https://bat-smg.wikipedia.org/wiki/Vikiped%C4%97j%C4%97:Pav%C4%ABzd%C4%97n%C4%93
 https://batepapo.uol.com.br/
 https://baystreetrecords.com/
 https://baystreetrecords.com/press-1
+https://baza.drom.ru/vladivostok/sell_spare_parts/bamper-zadnij-jaecoo-jeland-j6-novyj-original-136813097.html
 https://bbc.co.uk/
 https://bbc.com/
 https://bbc.github.io/accessibility-news-and-you/
@@ -5934,6 +5950,7 @@ https://bcl.wikipedia.org/wiki/Wikipedia:Help_for_Non-Bicolano_Speakers
 https://bcl.wikipedia.org/wiki/Wikipedyang_Gales
 https://bcl.wikisource.org/wiki/Special:CategoryTree
 https://bcl.wikisource.org/wiki/Special:SpecialPages
+https://bcl.wiktionary.org/w/index.php?id=65367&page=Panginot_na_Pahina&title=Espesyal%3ASambit%C3%B3n&wpFormIdentifier=titleform
 https://bcl.wiktionary.org/wiki/Panginot_na_Pahina
 https://bcl.wiktionary.org/wiki/Special:SpecialPages
 https://bconnected.berkeley.edu/
@@ -6230,6 +6247,7 @@ https://be.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D1%80%D1%82
 https://be.wikipedia.org/wiki/%D0%A1%D0%BF%D1%8D%D1%86%D1%8B%D1%8F%D0%BB%D1%8C%D0%BD%D1%8B%D1%8F:Newpages
 https://be.wikipedia.org/wiki/%D0%A1%D1%8B%D1%81%D1%83%D0%BD%D1%8B
 https://be.wikipedia.org/wiki/%D0%A1%D1%96%D0%BF%D1%83%D1%85%D0%B0%D0%B2%D1%8B%D1%8F
+https://be.wikipedia.org/wiki/%D0%A2%D1%8D%D0%B1%D1%80%D1%8B%D0%B7
 https://be.wikipedia.org/wiki/%D0%A3%D0%B4%D0%B7%D0%B5%D0%BB%D1%8C%D0%BD%D1%96%D0%BA:Yury_Tarasievich
 https://be.wikipedia.org/wiki/%D0%A3%D0%BA%D1%80%D0%B0%D1%96%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%92%D1%96%D0%BA%D1%96%D0%BF%D0%B5%D0%B4%D1%8B%D1%8F
 https://be.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:Orange_tabby_cat_sitting_on_fallen_leaves-Hisashi-01A.jpg
@@ -6523,6 +6541,7 @@ https://bg.wikipedia.org/wiki/%D0%92%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%B5%D0%BB%D
 https://bg.wikipedia.org/wiki/%D0%92%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B4
 https://bg.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80
 https://bg.wikipedia.org/wiki/%D0%93%D1%80%D1%8A%D0%B1%D0%BD%D0%B0%D1%87%D0%BD%D0%B8
+https://bg.wikipedia.org/wiki/%D0%93%D1%80%D1%8A%D1%86%D0%BA%D0%B8_%D0%B5%D0%B7%D0%B8%D0%BA
 https://bg.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%B5%D0%BD_%D0%BB%D1%8E%D0%B1%D0%B8%D0%BC%D0%B5%D1%86
 https://bg.wikipedia.org/wiki/%D0%94%D1%8F%D0%B4%D0%BE_%D0%9A%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0
 https://bg.wikipedia.org/wiki/%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE_%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE_%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%BE
@@ -7392,6 +7411,7 @@ https://bn.wikiquote.org/wiki/%E0%A6%89%E0%A6%87%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A
 https://bn.wikiquote.org/wiki/%E0%A6%89%E0%A6%87%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF:%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE_%E0%A6%93_%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BE%E0%A6%AC%E0%A6%B2%E0%A7%80
 https://bn.wikiquote.org/wiki/%E0%A6%89%E0%A6%87%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF:%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%A8_%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF
 https://bn.wikiquote.org/wiki/%E0%A6%89%E0%A6%87%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF:%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0
+https://bn.wikiquote.org/wiki/%E0%A6%9A%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%B0:Wikiquote-logo-bn.svg
 https://bn.wikiquote.org/wiki/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8_%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE
 https://bn.wikiquote.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B7:%E0%A6%85%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE_%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE
 https://bn.wikiquote.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B7:%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%A8
@@ -7940,10 +7960,12 @@ https://buddypress.org/tag/1-5/
 https://buddypress.org/tag/1-6/
 https://buddypress.org/tag/12-0-0/
 https://buffett.cnbc.com/
+https://bug.wikibooks.org/wiki/
 https://bug.wikinews.org/wiki/
 https://bug.wikipedia.org/w/index.php?action=info&title=Basa_Ugiq
 https://bug.wikipedia.org/w/index.php?bookcmd=book_creator&referer=Watangpola&title=Mallebbi%3ABuku
 https://bug.wikipedia.org/w/index.php?id=212355&page=Watangpola&title=Mallebbi%3AKutip&wpFormIdentifier=titleform
+https://bug.wikipedia.org/w/index.php?returnto=%E1%A8%91%E1%A8%98%E1%A8%94%E1%A8%97%E1%A8%95&title=Mallebbi%3AMasuk_log
 https://bug.wikipedia.org/w/index.php?returnto=Attarong%3AReplika+kapal+pinisi.jpg&title=Mallebbi%3ABuat_akun
 https://bug.wikipedia.org/wiki/
 https://bug.wikipedia.org/wiki/%E1%A8%80%E1%A8%86%E1%A8%97%E1%A8%94%E1%A8%97_(%E1%A8%95%E1%A8%9B%E1%A8%94%E1%A8%9A)
@@ -8078,6 +8100,7 @@ https://ca.wikibooks.org/wiki/Discussi%C3%B3:Portada
 https://ca.wikibooks.org/wiki/Especial:Enlla%C3%A7os/Portada
 https://ca.wikibooks.org/wiki/Especial:Enlla%C3%A7os/Viquillibres:Viquirepte
 https://ca.wikibooks.org/wiki/Especial:Registre_i_entrada
+https://ca.wikibooks.org/wiki/Estrat%C3%A8gies_de_millora_educativa/El_diagn%C3%B2stic_de_la_realitat_educativa
 https://ca.wikibooks.org/wiki/F%C3%ADsica_b%C3%A0sica_de_la_medicina_nuclear/Radioactivitat
 https://ca.wikibooks.org/wiki/Portada
 https://ca.wikibooks.org/wiki/Portal:Art
@@ -8140,6 +8163,7 @@ https://ca.wikipedia.org/w/index.php?redirect=no&title=Discussi%C3%B3%3AMisteri
 https://ca.wikipedia.org/w/index.php?redirect=no&title=Discussi%C3%B3%3ASexualitat
 https://ca.wikipedia.org/w/index.php?returnto=23+de+desembre&title=Especial%3ACrea_compte
 https://ca.wikipedia.org/w/index.php?returnto=29+de+desembre&title=Especial%3ACrea_compte
+https://ca.wikipedia.org/w/index.php?returnto=Animal+de+companyia&title=Especial%3ACrea_compte
 https://ca.wikipedia.org/w/index.php?returnto=Drama&title=Especial%3ACrea_compte
 https://ca.wikipedia.org/w/index.php?returnto=Especial%3ACanvis+recents&title=Especial%3ARegistre_i_entrada
 https://ca.wikipedia.org/w/index.php?returnto=Especial%3AEnlla%C3%A7os%2FPortada&title=Especial%3ACrea_compte
@@ -8376,6 +8400,7 @@ https://calendly.com/
 https://calendly.com/about
 https://calendly.com/blog
 https://calendly.com/blog/calendly-versus-otter
+https://calendly.com/blog/calendly-vs-chili-piper
 https://calendly.com/blog/compare-calendly
 https://calendly.com/blog/education-and-nonprofit
 https://calendly.com/blog/engineering
@@ -8857,6 +8882,7 @@ https://ceb.wikipedia.org/wiki/Internet
 https://ceb.wikipedia.org/wiki/Iro
 https://ceb.wikipedia.org/wiki/Kahadlok
 https://ceb.wikipedia.org/wiki/Kategoriya:Matematika
+https://ceb.wikipedia.org/wiki/Kategoriya:Mga_Pilipinong_maghuhuni
 https://ceb.wikipedia.org/wiki/Kategoriya:Musika
 https://ceb.wikipedia.org/wiki/Kategoriya:Root
 https://ceb.wikipedia.org/wiki/Kategoriya:User_de-1
@@ -9446,6 +9472,7 @@ https://co.wikipedia.org/wiki/Lingua_corsa
 https://co.wikipedia.org/wiki/Lingua_francese
 https://co.wikipedia.org/wiki/Lingua_latina
 https://co.wikipedia.org/wiki/Linguaghju
+https://co.wikipedia.org/wiki/Lingui_indoauropei
 https://co.wikipedia.org/wiki/Litteratura
 https://co.wikipedia.org/wiki/M%C3%A8rcuri
 https://co.wikipedia.org/wiki/Marcuri
@@ -9472,6 +9499,7 @@ https://code.jquery.com/jquery/
 https://code.jquery.com/qunit/qunit-3.0.0.css
 https://code.jquery.com/ui/1.13.0/themes/eggplant/jquery-ui.css
 https://code.jquery.com/ui/1.13.0/themes/humanity/jquery-ui.css
+https://code.jquery.com/ui/1.13.0/themes/smoothness/jquery-ui.css
 https://code.jquery.com/ui/1.13.3/themes/redmond/jquery-ui.css
 https://code.jquery.com/ui/1.13.3/themes/trontastic/jquery-ui.css
 https://code.jquery.com/ui/1.14.0-beta.2/themes/flick/jquery-ui.css
@@ -9630,6 +9658,7 @@ https://commons.wikimedia.org/wiki/File:Crymean_Tatar_lang.png
 https://commons.wikimedia.org/wiki/File:Crystal128-kcoloredit.svg
 https://commons.wikimedia.org/wiki/File:Crystal_Clear_app_korganizer.png
 https://commons.wikimedia.org/wiki/File:Datumdem.svg
+https://commons.wikimedia.org/wiki/File:Detailed_ethnic_map_of_Nagorno-Karabakh_before_the_First_Karabakh_War_(with_legend).png
 https://commons.wikimedia.org/wiki/File:DobrujaTatarsMap.jpg
 https://commons.wikimedia.org/wiki/File:Espera-Art%C3%ADculo_bueno.svg
 https://commons.wikimedia.org/wiki/File:Example.svg
@@ -9725,6 +9754,7 @@ https://commons.wikimedia.org/wiki/Special:UploadWizard?uselang=sq
 https://commons.wikimedia.org/wiki/Special:UploadWizard?uselang=tg
 https://commons.wikimedia.org/wiki/Special:UploadWizard?uselang=wa
 https://commons.wikimedia.org/wiki/Special:UploadWizard?uselang=war
+https://commons.wikimedia.org/wiki/Special:UserRights/Royalbroil
 https://commons.wikimedia.org/wiki/Special:WhatLinksHere/Category:User_UTC%2B2
 https://commons.wikimedia.org/wiki/Special:WhatLinksHere/File:191125_Taylor_Swift_at_the_2019_American_Music_Awards.png
 https://commons.wikimedia.org/wiki/Special:WhatLinksHere/File:Nine_Inch_Nails_CoronaCapital_Mexico_Nov2018_930pm.jpg
@@ -10140,6 +10170,7 @@ https://creators.brave.com/
 https://creators.supercell.com/
 https://creditkarma.com/
 https://crh.wikipedia.org/w/index.php?action=info&title=Ba%C5%9F_Saife
+https://crh.wikipedia.org/w/index.php?action=show-download-screen&page=Vikipediya%3ACemaat_portal%C4%B1&title=Mahsus%3ADownloadAsPdf
 https://crh.wikipedia.org/w/index.php?returnto=1491&title=Mahsus%3AHesapOlu%C5%9Ftur
 https://crh.wikipedia.org/w/index.php?returnto=Ba%C5%9F+Saife&title=Mahsus%3AHesapOlu%C5%9Ftur
 https://crh.wikipedia.org/w/index.php?returnto=Ba%C5%9F+Saife&title=Mahsus%3AKullan%C4%B1c%C4%B1OturumuA%C3%A7ma
@@ -11080,6 +11111,7 @@ https://d.odsyms15.com/click?aid=yGXwwcILFPMC30BByyxrj3
 https://d.odsyms15.com/click?aid=yK8Y5kxqqZVo5oskW5Egz2
 https://d.repubblica.it/door/
 https://d.repubblica.it/door/2026/12/07/news/casa_crocetta_milano_architettura-425772427/
+https://d.repubblica.it/door/2026/12/10/news/sandie_roy_saul_galleria_parigi-425782818/
 https://d1kusojqr3t85q.cloudfront.net/jrz4hnnvdyct/7hKQtlxEoc4JzAGplHlfwJ/2e3118c9fd439a8c09848de1777e2123/360074442231_RVD3_Plus_manual_US-ANZ_English_v2-1_web.pdf
 https://d1kusojqr3t85q.cloudfront.net/jrz4hnnvdyct/dOT9TXfZcQjgUVrmTHypQ/72f29a068b5d9918dbfe1fae0a3e189f/Ring_Cameras_SpotlightCamPro_PoE_2ndGen_HSG_US_Manual.pdf
 https://d1kusojqr3t85q.cloudfront.net/jrz4hnnvdyct/qTzlQvU4nV1O2GJpcvZtx/8c17e3784e19f6691250560e3b8280b4/US_Video_Doorbell_Pro_Installation-Manual.pdf
@@ -11965,6 +11997,7 @@ https://dewikinews-rss.toolforge.org/
 https://dga.wikipedia.org/wiki/Andon%C9%9B%C9%9B
 https://dga.wikipedia.org/wiki/Special:RecentChangesLinked
 https://dha.libanswers.com/
+https://dha.libanswers.com/faq/420398
 https://dha.libanswers.com/form?queue_id=7363
 https://dha.libguides.com/Ovid
 https://dha.libguides.com/UpToDate
@@ -11974,6 +12007,7 @@ https://diataxis.fr/
 https://diataxis.fr/map/
 https://diataxis.fr/theory/
 https://dify.ai/
+https://dify.ai/ja/solutions/assessment-and-testing
 https://dify.ai/solutions/assessment-and-testing
 https://digicert.com/
 https://digitallibrary.un.org/record/3893510?ln=en
@@ -12219,6 +12253,7 @@ https://docs.digitalocean.com/products/inference/
 https://docs.digitalocean.com/products/inference/how-to/use-inference-router/
 https://docs.digitalocean.com/products/inference/how-to/use-responses-api/
 https://docs.digitalocean.com/products/managed-agents/action-gateway/
+https://docs.digitalocean.com/products/managed-agents/action-gateway/concepts/
 https://docs.digitalocean.com/reference/doctl/reference/harness-runtime/
 https://docs.docker.com/ai/sandboxes/cloud/usage/
 https://docs.docker.com/ai/sandboxes/configuration/credentials/
@@ -12395,6 +12430,7 @@ https://docs.stripe.com/connect
 https://docs.stripe.com/connect/payouts-bank-accounts
 https://docs.stripe.com/connect/stablecoin-payouts
 https://docs.stripe.com/connect/supported-embedded-components?platform=web
+https://docs.stripe.com/crypto/onramp/embedded-components
 https://docs.stripe.com/development
 https://docs.stripe.com/get-started
 https://docs.stripe.com/get-started/use-cases
@@ -12591,6 +12627,7 @@ https://doubleverify.com/blog/tag/ctv
 https://doubleverify.com/blog/tag/fraud
 https://doubleverify.com/blog/tag/news-accelerator
 https://doubleverify.com/blog/tag/viewability
+https://doubleverify.com/blog/web/verify/ads-txt-under-attack-how-fraudsters-exploit-a-system-meant-to-protect-advertisers
 https://doubleverify.com/blog/web/verify/dv-news-accelerator-update-introducing-new-tools-to-maximize-publisher-revenue-and-ad-scale-while-mitigating-the-impact-of-keyword-avoidance
 https://doubleverify.com/blog/web/verify/fraud-alert-a-ctv-scheme-is-lurking-in-premium-sports-inventory
 https://doubleverify.com/channels/commerce-media
@@ -12962,6 +12999,7 @@ https://el.wikipedia.org/wiki/%CE%94%CF%85%CE%BD%CE%B1%CF%83%CF%84%CE%B5%CE%AF%C
 https://el.wikipedia.org/wiki/%CE%94%CF%8D%CF%83%CE%B7
 https://el.wikipedia.org/wiki/%CE%95%CE%AF%CE%B4%CE%BF%CF%82_(%CE%B2%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%AF%CE%B1)
 https://el.wikipedia.org/wiki/%CE%95%CE%B9%CE%B4%CE%B9%CE%BA%CF%8C:%CE%91%CE%BD%CE%B1%CE%B6%CE%AE%CF%84%CE%B7%CF%83%CE%B7
+https://el.wikipedia.org/wiki/%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%B5%CF%81%CE%AF%CE%B1_%CF%84%CE%BF%CF%85_%CE%BB%CF%8C%CE%B3%CE%BF%CF%85
 https://el.wikipedia.org/wiki/%CE%95%CE%BB%CE%B5%CF%8D%CE%B8%CE%B5%CF%81%CE%BF_%CF%80%CE%B5%CF%81%CE%B9%CE%B5%CF%87%CF%8C%CE%BC%CE%B5%CE%BD%CE%BF
 https://el.wikipedia.org/wiki/%CE%95%CE%BB%CE%B9%CF%83%CE%AC%CE%B2%CE%B5%CF%84_%CE%92%CE%84_%CF%84%CE%BF%CF%85_%CE%97%CE%BD%CF%89%CE%BC%CE%AD%CE%BD%CE%BF%CF%85_%CE%92%CE%B1%CF%83%CE%B9%CE%BB%CE%B5%CE%AF%CE%BF%CF%85
 https://el.wikipedia.org/wiki/%CE%98%CE%B7%CE%BB%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CF%8C
@@ -13226,6 +13264,7 @@ https://en.wikipedia.org/wiki/Free_content
 https://en.wikipedia.org/wiki/Free_software
 https://en.wikipedia.org/wiki/Fultondale,_Alabama
 https://en.wikipedia.org/wiki/Genus
+https://en.wikipedia.org/wiki/Geocoding
 https://en.wikipedia.org/wiki/Gogebic_County,_Michigan
 https://en.wikipedia.org/wiki/Government
 https://en.wikipedia.org/wiki/Grand_Haven,_Michigan
@@ -13349,6 +13388,7 @@ https://en.wikipedia.org/wiki/Wikipedia:Good_articles
 https://en.wikipedia.org/wiki/Wikipedia:IRC
 https://en.wikipedia.org/wiki/Wikipedia:Local_Embassy
 https://en.wikipedia.org/wiki/Wikipedia:Main_Page/Errors
+https://en.wikipedia.org/wiki/Wikipedia:Main_Page/Errors/Administrator_instructions
 https://en.wikipedia.org/wiki/Wikipedia:Maintenance
 https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style
 https://en.wikipedia.org/wiki/Wikipedia:Meetup
@@ -13520,6 +13560,7 @@ https://eo.wikipedia.org/w/index.php?id=7137962&page=Felinologio&title=Speciala%
 https://eo.wikipedia.org/w/index.php?returnto=Egea+maro&title=Speciala%C4%B5o%3AEnsaluti
 https://eo.wikipedia.org/w/index.php?returnto=Egipt-araba+lingvo&title=Speciala%C4%B5o%3AEnsaluti
 https://eo.wikipedia.org/w/index.php?returnto=Fosilio&title=Speciala%C4%B5o%3AKrei_konton
+https://eo.wikipedia.org/w/index.php?returnto=Helpo%3AInterlingva+ligilo&title=Speciala%C4%B5o%3AKrei_konton
 https://eo.wikipedia.org/w/index.php?returnto=Helpo%3ARedakti&title=Speciala%C4%B5o%3AEnsaluti
 https://eo.wikipedia.org/w/index.php?returnto=Helpo%3ARedakti&title=Speciala%C4%B5o%3AKrei_konton
 https://eo.wikipedia.org/w/index.php?returnto=Lukas+Moodysson&title=Speciala%C4%B5o%3AKrei_konton
@@ -13589,6 +13630,7 @@ https://eo.wikipedia.org/wiki/Portalo:Kulturo
 https://eo.wikipedia.org/wiki/Portalo:Portalejo
 https://eo.wikipedia.org/wiki/Rondaj_kanaoj
 https://eo.wikipedia.org/wiki/Sistematiko
+https://eo.wikipedia.org/wiki/Svazilando
 https://eo.wikipedia.org/wiki/T-Tago
 https://eo.wikipedia.org/wiki/Telegram_(aplika%C4%B5o)
 https://eo.wikipedia.org/wiki/Trakio
@@ -13853,6 +13895,7 @@ https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Wikipedia:Informes_de_
 https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Wikipedia:Portada
 https://es.wikipedia.org/wiki/Especial:CambiosEnEnlazadas/Wikipedia:Qui%C3%A9n_es_responsable_de_estas_p%C3%A1ginas
 https://es.wikipedia.org/wiki/Especial:CambiosRecientes
+https://es.wikipedia.org/wiki/Especial:Contribuciones/Damiana_la_m%C3%A1s_hermosa
 https://es.wikipedia.org/wiki/Especial:Estad%C3%ADsticas
 https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/21.%C2%BA_Grupo_de_Ej%C3%A9rcitos
 https://es.wikipedia.org/wiki/Especial:LoQueEnlazaAqu%C3%AD/Archivo:Supplies_being_unloaded_from_a_ship_at_the_Mulberry_artificial_harbour_at_Arromanches_in_Normandy,_July_1944._B7231.jpg
@@ -14822,6 +14865,7 @@ https://finance.mail.ru/
 https://finance.mail.ru/currency/cbrf/azn/
 https://finance.mail.ru/currency/cbrf/byn/
 https://finance.mail.ru/currency/cbrf/hkd/
+https://finance.mail.ru/currency/frs/eur/
 https://finance.mail.ru/nalogi/
 https://firebase.google.com/
 https://firebase.google.com/community/learn
@@ -14860,6 +14904,7 @@ https://fiverr.com/
 https://fj.wikipedia.org/wiki/Category:Linguistics
 https://fj.wikipedia.org/wiki/Category:Vuravura_(Veivuravura)
 https://fj.wikipedia.org/wiki/Kemikali_veivakaduavatataki
+https://fj.wiktionary.org/w/index.php?title=Special%3AUrlShortener&url=https%3A%2F%2Ffj.wiktionary.org%2Fwiki%2Fnato
 https://fj.wiktionary.org/wiki/nato
 https://fkks.com/
 https://fkks.com/disclaimer
@@ -15062,6 +15107,7 @@ https://fr.wikipedia.org/
 https://fr.wikipedia.org/w/index.php?action=edit&title=Bay_View_%28Michigan%29
 https://fr.wikipedia.org/w/index.php?action=edit&title=Portail%3APolitique
 https://fr.wikipedia.org/w/index.php?action=history&title=Portail%3ACulture
+https://fr.wikipedia.org/w/index.php?action=info&title=1re_arm%C3%A9e_%28%C3%89tats-Unis%29
 https://fr.wikipedia.org/w/index.php?action=info&title=30e_corps_d%27arm%C3%A9e_%28Royaume-Uni%29
 https://fr.wikipedia.org/w/index.php?action=info&title=Portail%3ACulture
 https://fr.wikipedia.org/w/index.php?action=info&title=U.S._Route_31
@@ -15358,6 +15404,7 @@ https://ga.wikipedia.org/wiki/O%C3%ADche_Chinn_Bliana
 https://ga.wikipedia.org/wiki/Oile%C3%A1in_Pitcairn
 https://ga.wikipedia.org/wiki/Ord_(bitheola%C3%ADocht)
 https://ga.wikipedia.org/wiki/Speisialta:Recentchanges
+https://ga.wikipedia.org/wiki/T%C3%ADogar
 https://ga.wikipedia.org/wiki/Thomas_Edison
 https://ga.wikipedia.org/wiki/Tytonidae
 https://ga.wikipedia.org/wiki/Uimhir_adamhach
@@ -15758,6 +15805,7 @@ https://github.com/huggingface/peft
 https://github.com/huggingface/text-embeddings-inference
 https://github.com/itchio/itch/actions
 https://github.com/itchio/itch/issues
+https://github.com/itchio/itch/issues?q=is%3Aissue+state%3Aclosed
 https://github.com/itchio/itch/releases/tag/v26.17.0
 https://github.com/jakartaee/collateral
 https://github.com/jekyll/jemoji
@@ -15838,6 +15886,7 @@ https://github.com/login?return_to=%2Fjquery%2Fjquery-wp-content
 https://github.com/login?return_to=%2Ftopic.cross-platform
 https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2F1502shivam-singh
 https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2FFortAwesome%2FFont-Awesome%2Fforks
+https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fapache%2Fcomdev-working-groups%2Ftags
 https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fapache%2Fjena%2Fblob%2Fmain%2FCONTRIBUTING.md
 https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fbluesky-social%2Fatproto
 https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fbrave%2Fbrave-browser%2Fissues%2F63000
@@ -15934,6 +15983,7 @@ https://github.com/orgs/jquery/followers
 https://github.com/orgs/jquery/packages
 https://github.com/orgs/jquery/packages?ecosystem=maven
 https://github.com/orgs/jquery/packages?ecosystem=npm
+https://github.com/orgs/jquery/repositories
 https://github.com/orgs/stripe/followers
 https://github.com/orgs/stripe/packages
 https://github.com/orgs/stripe/sponsoring
@@ -15987,6 +16037,7 @@ https://github.com/resources/insights/agentic-customer-feedback-workflow
 https://github.com/resources/insights/climbing-the-agentic-ladder-from-assistance-to-orchestration
 https://github.com/resources/whitepapers/collaboration-is-key-to-devops-success?locale=en-US
 https://github.com/resources/whitepapers/gartner-magic-quadrant-and-critical-capabilities-for-ai-code-assistants
+https://github.com/resources/whitepapers/gartner-magic-quadrant-for-enterprise-ai-coding-agents?locale=en-US
 https://github.com/resources/whitepapers/github-actions-cheat?locale=en-US
 https://github.com/resources/whitepapers/three-appsec-pitfalls-security?locale=en-US
 https://github.com/resources/whitepapers?locale=en-US
@@ -16105,6 +16156,7 @@ https://github.com/topics/nginx-manipulating-response-headers
 https://github.com/topics/quic
 https://github.com/topics/quic?o=desc&s=updated
 https://github.com/topics/security
+https://github.com/topics/windows
 https://github.com/trending
 https://github.com/trending?spoken_language_code=aa
 https://github.com/trending?spoken_language_code=ar
@@ -16397,6 +16449,7 @@ https://gsas.harvard.edu/
 https://gstatic.com/
 https://gtld-servers.net/
 https://gtm-a2b2.com/
+https://gu.wikipedia.org/w/index.php?action=history&title=%E0%AA%A2%E0%AA%BE%E0%AA%82%E0%AA%9A%E0%AB%8B%3A%E0%AA%AA%E0%AB%8D%E0%AA%B0%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%81%E0%AA%A4_%E0%AA%B2%E0%AB%87%E0%AA%96
 https://gu.wikipedia.org/wiki/%E0%AA%A2%E0%AA%BE%E0%AA%82%E0%AA%9A%E0%AB%8B:%E0%AA%AA%E0%AB%8D%E0%AA%B0%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%81%E0%AA%A4_%E0%AA%B2%E0%AB%87%E0%AA%96
 https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AB%8D%E0%AA%B5%E0%AB%80%E0%AA%AA%E0%AA%95%E0%AA%B2%E0%AB%8D%E0%AA%AA
 https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%A3%E0%AB%80%E0%AA%B6%E0%AA%BE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%8D%E0%AA%B0
@@ -16413,6 +16466,7 @@ https://gu.wikiquote.org/wiki/
 https://gu.wikisource.org/wiki/Special:SpecialPages
 https://guangtao.taobao.com/
 https://guangtao.taobao.com/category-meizhuang
+https://guangtao.taobao.com/product-16c4265f5399e22982cc228e98d01a742d9bd4b1fecd1aecdf0cd10c1645c595.html
 https://guangtao.taobao.com/topic-201210406.html
 https://guc.wikipedia.org/wiki/Juya_jeket%C3%BC
 https://gulfsignal.ai/
@@ -16583,6 +16637,7 @@ https://handbook.gitlab.com/handbook/people-group/employment-branding/content-li
 https://hao.360.cn/
 https://harvard.edu/
 https://harvardforest.fas.harvard.edu/
+https://harvardforest.fas.harvard.edu/data-archives/northern-forest-forum/
 https://haveibeenpwned.com/
 https://haw.wikipedia.org/wiki/Taylor_Swift
 https://haw.wikipedia.org/wiki/Wikipedia:Nohona_kuhina
@@ -16744,6 +16799,7 @@ https://he.wikipedia.org/w/index.php?returnto=%D7%95%D7%99%D7%A7%D7%99%D7%A4%D7%
 https://he.wikipedia.org/w/index.php?returnto=%D7%A4%D7%95%D7%A8%D7%98%D7%9C%3A%D7%90%D7%95%D7%A8%D7%A0%D7%99%D7%AA%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94&title=%D7%9E%D7%99%D7%95%D7%97%D7%93%3A%D7%94%D7%A8%D7%A9%D7%9E%D7%94_%D7%9C%D7%97%D7%A9%D7%91%D7%95%D7%9F
 https://he.wikipedia.org/w/index.php?returnto=%D7%AA%D7%A8%D7%9B%D7%95%D7%91%D7%AA&title=%D7%9E%D7%99%D7%95%D7%97%D7%93%3A%D7%94%D7%A8%D7%A9%D7%9E%D7%94_%D7%9C%D7%97%D7%A9%D7%91%D7%95%D7%9F
 https://he.wikipedia.org/wiki/
+https://he.wikipedia.org/wiki/%D7%90%D7%92%D7%9D_%D7%98%D7%95%D7%91%D7%94
 https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%91%D7%A0%D7%99%D7%9D
 https://he.wikipedia.org/wiki/%D7%90%D7%9E%D7%A0%D7%95%D7%AA_%D7%99%D7%A4%D7%A0%D7%99%D7%AA
 https://he.wikipedia.org/wiki/%D7%93%D7%99%D7%99%D7%96%D7%99_%D7%A8%D7%99%D7%93%D7%9C%D7%99
@@ -16906,11 +16962,13 @@ https://help.bbc.com/hc/en-us/sections/39027373963027-Audio
 https://help.classlink.com/s/article/Back-to-School-Checklist-End-of-School-Year
 https://help.databricks.com/
 https://help.dropbox.com/integrations/connect-to-meta-muse
+https://help.dropbox.com/replay
 https://help.dyn.com/
 https://help.dyn.com/updater/
 https://help.figma.com/hc/en-us/articles/360039818874-Smart-animate-layers-between-frames
 https://help.figma.com/hc/en-us/articles/360039957634-Edit-vector-layers
 https://help.figma.com/hc/en-us/articles/45639871510295-Allow-Figma-s-outbound-IP-addresses
+https://help.figma.com/hc/sections/20830735292567
 https://help.github.com/
 https://help.github.com/articles/github-privacy-statement/
 https://help.github.com/privacy-policy
@@ -17213,6 +17271,7 @@ https://hu.wikipedia.org/wiki/Bretagne
 https://hu.wikipedia.org/wiki/Csal%C3%A1d_(rendszertan)
 https://hu.wikipedia.org/wiki/Dej_(h%C3%B3nap)
 https://hu.wikipedia.org/wiki/Dr%C3%A1ma
+https://hu.wikipedia.org/wiki/Eur%C3%B3pai_Gazdas%C3%A1gi_T%C3%A9rs%C3%A9g
 https://hu.wikipedia.org/wiki/F%C3%A1jl:Disambig.svg
 https://hu.wikipedia.org/wiki/Grand_Haven
 https://hu.wikipedia.org/wiki/J%C3%BCan-dinasztia
@@ -17310,6 +17369,7 @@ https://huggingface.co/LH-Tech-AI/models
 https://huggingface.co/LahariChowtoori
 https://huggingface.co/Lightricks/LTX-2.5
 https://huggingface.co/Lightricks/LTX-2.5/tree/main
+https://huggingface.co/MCG-NJU/videomae-base-finetuned-kinetics
 https://huggingface.co/MengniWang
 https://huggingface.co/MultiverseComputingCAI
 https://huggingface.co/MultiverseComputingCAI/Ash-DROID
@@ -17438,6 +17498,7 @@ https://huggingface.co/datasets/Teen-Different/grpo-oumi-synthetic-claims
 https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT
 https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT/viewer/
 https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-100B
+https://huggingface.co/datasets/Yootta/World-SimReady-Home
 https://huggingface.co/datasets/aimar00/OpenFrontier-10K
 https://huggingface.co/datasets/aimar00/OpenFrontier-10K/tree/main
 https://huggingface.co/datasets/aimar00/OpenFrontier-10K/viewer/default/train
@@ -17556,6 +17617,7 @@ https://huggingface.co/facebook
 https://huggingface.co/facebook/dinov3-convnext-small-pretrain-lvd1689m
 https://huggingface.co/facebook/papers
 https://huggingface.co/facebook/sam-3d-body-dinov3
+https://huggingface.co/facebook/sam-3d-body-dinov3/kaggle
 https://huggingface.co/facebook/spacetimer-nano
 https://huggingface.co/featherless-ai
 https://huggingface.co/genmo
@@ -17719,6 +17781,7 @@ https://huggingface.co/papers/2603.05706
 https://huggingface.co/papers/2607.21075
 https://huggingface.co/papers/2610.21500
 https://huggingface.co/papers/2612.02821
+https://huggingface.co/papers/2612.06330
 https://huggingface.co/papers/2612.14021
 https://huggingface.co/papers/2612.16433
 https://huggingface.co/papers/2612.33907
@@ -17754,6 +17817,7 @@ https://huggingface.co/shriyaa44/models
 https://huggingface.co/shruthib
 https://huggingface.co/shruthib/papers
 https://huggingface.co/shuyuej
+https://huggingface.co/shuyuej/Meta-Llama-3-8B-Instruct-GPTQ
 https://huggingface.co/sn1c
 https://huggingface.co/someusername2
 https://huggingface.co/spaces
@@ -17807,6 +17871,7 @@ https://huggingface.co/tasks/visual-question-answering
 https://huggingface.co/tasks/zero-shot-object-detection
 https://huggingface.co/thinkingmachines/Inkling-2-Mini
 https://huggingface.co/thinkingmachines/Inkling-2-Small/discussions/18
+https://huggingface.co/tomcat
 https://huggingface.co/unilm
 https://huggingface.co/unsloth
 https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
@@ -17816,6 +17881,7 @@ https://huggingface.co/vinnybopparino
 https://huggingface.co/wassemgtk
 https://huggingface.co/wassemgtk/papers
 https://huggingface.co/writer-kerim
+https://huggingface.co/writer-kerim/models
 https://huggingface.co/writer-security
 https://huggingface.co/xavierht
 https://huggingface.co/xiaoying0505
@@ -18117,6 +18183,7 @@ https://indexexchange.com/
 https://india.oup.com/
 https://india.oup.com/section/dictionaries/englishdictionaries/
 https://india.oup.com/section/elt/elt-test-prep/
+https://india.oup.com/section/high-edu/businessmanag/
 https://india.wordcamp.org/2027/call-for-organizers/
 https://indiatimes.com/
 https://indigenous.cornell.edu/
@@ -18144,6 +18211,7 @@ https://info.arxiv.org/index.html
 https://info.microsoft.com/ww-landing-microsoft-365-contact-me.html
 https://info.xnxx.com/contact
 https://info.xnxx.com/legal/privacynotice
+https://info.xvideos.net/cpp
 https://infograficos.camara.leg.br/eca-digital/
 https://informeddelivery.usps.com/
 https://infra-reports.apache.org/
@@ -18258,6 +18326,7 @@ https://ip-api.com/docs/dns
 https://ip-api.com/docs/legal
 https://ipify.org/
 https://ipo.blog.gov.uk/
+https://ipo.blog.gov.uk/category/schools/
 https://ipv4only.arpa/
 https://ipv6.he.net/certification
 https://ipv6.he.net/presentations.php
@@ -18398,6 +18467,7 @@ https://issuu.com/legal/dmca
 https://issuu.com/legal/dsa
 https://issuu.com/legal/privacy
 https://issuu.com/legal/terms
+https://issuu.com/libuow
 https://issuu.com/lite-magazin/docs/geschenkideen-special_2026
 https://issuu.com/magazinefisheco/docs/_magazinefisheco_1_2026
 https://issuu.com/manoamanopv/docs/empleos_1576
@@ -18507,6 +18577,7 @@ https://it.wikinews.org/wiki/Portale:America_meridionale
 https://it.wikinews.org/wiki/Portale:Comunit%C3%A0
 https://it.wikinews.org/wiki/Portale:Europa
 https://it.wikinews.org/wiki/Portale:Giustizia_e_criminalit%C3%A0
+https://it.wikinews.org/wiki/Problemi_con_i_voli_della_Delta_Airlines
 https://it.wikinews.org/wiki/Speciale:Recentchanges
 https://it.wikinews.org/wiki/Speciale:Statistiche
 https://it.wikinews.org/wiki/Treviso,_bimba_di_18_mesi_travolta_dal_tosaerba,_ricoverata_in_pediatria:_%C3%A8_gravissima
@@ -19555,6 +19626,7 @@ https://itch.io/physical-games/on-sale/tag-osr
 https://itch.io/physical-games/on-sale/tag-solo-rpg
 https://itch.io/physical-games/on-sale/tag-supplement
 https://itch.io/physical-games/tag-business-card/tag-fantasy
+https://itch.io/physical-games/tag-business-card/tag-fantasy/tag-survival
 https://itch.io/physical-games/tag-dungeons-and-dragons
 https://itch.io/physical-games/tag-dungeons-and-dragons/tag-fantasy
 https://itch.io/physical-games/tag-dungeons-and-dragons/tag-osr
@@ -19629,6 +19701,7 @@ https://itch.io/sales?facets=c.5&max_price=10&sort=price_low
 https://itch.io/sales?facets=c.5&max_price=5
 https://itch.io/sales?facets=c.5&max_price=5&min_discount=75
 https://itch.io/sales?facets=c.5&min_discount=20&sort=price_low
+https://itch.io/sales?facets=c.5&min_discount=50&sort=rating
 https://itch.io/sales?facets=c.5&min_discount=90&sort=price_low
 https://itch.io/sales?facets=c.5&sort=popular
 https://itch.io/sales?facets=c.5&sort=price_low
@@ -20059,6 +20132,7 @@ https://ja.wikiversity.org/wiki/Portal:%E7%90%86%E5%AD%A6
 https://ja.wikivoyage.org/w/index.php?action=show-download-screen&page=%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8&title=%E7%89%B9%E5%88%A5%3ADownloadAsPdf
 https://ja.wikivoyage.org/w/index.php?bookcmd=book_creator&referer=%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8&title=%E7%89%B9%E5%88%A5%3A%E3%83%96%E3%83%83%E3%82%AF
 https://ja.wikivoyage.org/w/index.php?id=60125&page=%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8&title=%E7%89%B9%E5%88%A5%3A%E3%81%93%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E5%BC%95%E7%94%A8&wpFormIdentifier=titleform
+https://ja.wikivoyage.org/w/index.php?returnto=%E6%97%85%E7%A8%8B&title=%E7%89%B9%E5%88%A5%3A%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3
 https://ja.wikivoyage.org/w/index.php?title=%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8&useparsoid=0
 https://ja.wikivoyage.org/wiki/%E3%83%98%E3%83%AB%E3%83%97:%E7%9B%AE%E6%AC%A1
 https://ja.wikivoyage.org/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8
@@ -20269,6 +20343,7 @@ https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%90%E1%83%A2%E1%83%94%E1%83%92%E1%8
 https://ka.wikipedia.org/wiki/%E1%83%9A%E1%83%94%E1%83%98%E1%83%A2%E1%83%94
 https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%9D%E1%83%A0%E1%83%A4%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90_(%E1%83%91%E1%83%98%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
 https://ka.wikipedia.org/wiki/%E1%83%9C%E1%83%98%E1%83%95%E1%83%97%E1%83%98%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%90
+https://ka.wikipedia.org/wiki/%E1%83%9D%E1%83%93%E1%83%98%E1%83%9C%E1%83%98
 https://ka.wikipedia.org/wiki/%E1%83%9D%E1%83%AF%E1%83%90%E1%83%AE%E1%83%98_(%E1%83%91%E1%83%98%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%92%E1%83%98%E1%83%90)
 https://ka.wikipedia.org/wiki/%E1%83%9E%E1%83%90%E1%83%9A%E1%83%94%E1%83%9D%E1%83%AA%E1%83%94%E1%83%9C%E1%83%98
 https://ka.wikipedia.org/wiki/%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%90%E1%83%9A%E1%83%98:%E1%83%90%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%98%E1%83%90
@@ -20473,6 +20548,7 @@ https://kk.wikipedia.org/wiki/%D0%AD%D0%BD%D1%82%D0%BE%D0%BD%D0%B8_%D0%A5%D0%BE%
 https://kk.wikipedia.org/wiki/%D0%AD%D1%80%D0%BD%D0%B5%D1%81%D1%82_%D0%A5%D0%B5%D0%BC%D0%B8%D0%BD%D0%B3%D1%83%D1%8D%D0%B9
 https://kk.wikipedia.org/wiki/%D2%9A%D0%BE%D1%82%D1%8B%D1%80_%D2%9B%D0%B0%D0%B9%D1%8B%D2%A3
 https://kk.wikipedia.org/wiki/Linux
+https://kk.wikipedia.org/wiki/URL
 https://klaviyo.com/
 https://kleinanzeigen.de/
 https://kleinanzeigen.de/advertising
@@ -20612,6 +20688,7 @@ https://kubernetes.io/pl/
 https://kuchnia.wp.pl/
 https://kuchnia.wp.pl/po-swiatecznym-przejedzeniu-robie-te-lekka-zapiekanke-wystarczy-kilka-skladnikow-i-piekarnik-7366762658818464a
 https://kuchnia.wp.pl/wideo
+https://kuchnia.wp.pl/zamiast-zupy-mlecznej-z-ryzem-jem-natto-w-japonii-to-sniadaniowy-klasyk-7353194568660992a
 https://kunluncan.com/
 https://kv.wikipedia.org/wiki/%D0%9A%C3%B6%D0%B4%D0%B7%D1%8B%D0%B4_%D0%9F%C3%B6%D0%BB%D1%8C
 https://kw.wikipedia.org/w/index.php?action=show-download-screen&page=Aberpennar&title=Arbennek%3ADownloadAsPdf
@@ -20867,6 +20944,7 @@ https://lb.wikipedia.org/wiki/XXX_Corps_(Vereenegt_Kinnekr%C3%A4ich)
 https://lbe.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A2%D0%B0%D1%80%D0%B8%D1%85%D1%80%D0%B0%D0%BB_%D0%BA%D1%8C%D1%83%D1%80%D1%85%D1%8C%D1%80%D1%83
 https://learn-cloudsecurity.cisco.com/xdr-library/xdr-blind-eagle-demo
 https://learn.chatgpt.com/api/docs/guides/frontend-prompt
+https://learn.chatgpt.com/api/docs/tokenizer
 https://learn.chatgpt.com/docs
 https://learn.chatgpt.com/docs/agent-configuration/speed
 https://learn.chatgpt.com/docs/amazon-bedrock
@@ -21057,6 +21135,7 @@ https://login.mailchimp.com/signup/
 https://login.seedtag.com/authenticate?redirect_url=https%3A%2F%2Fpublishers.seedtag.com
 https://login.tailscale.com/start
 https://login.tailscale.com/welcome
+https://login.wordpress.org/?from=bbpress.org&locale=en_US&redirect_to=https%3A%2F%2Fbbpress.org%2Fforums%2Ftopic%2Fphp-version-compatibility%2F
 https://login.wordpress.org/?locale=en_US&redirect_to=https%3A%2F%2Fprofiles.wordpress.org%2Fagnieszkablu%2F
 https://login.wordpress.org/?locale=en_US&redirect_to=https%3A%2F%2Fwordpress.org%2Fpatterns
 https://login.wordpress.org/?locale=en_US&redirect_to=https%3A%2F%2Fwordpress.org%2Fphotos%2Fphoto%2F2656b350c7
@@ -21106,6 +21185,7 @@ https://lt.wikipedia.org/wiki/
 https://lt.wikipedia.org/wiki/Albanai
 https://lt.wikipedia.org/wiki/Anthony_Hopkins
 https://lt.wikipedia.org/wiki/Chemin%C4%97_med%C5%BEiaga
+https://lt.wikipedia.org/wiki/Graikai
 https://lt.wikipedia.org/wiki/Indijos_istorija
 https://lt.wikipedia.org/wiki/Ispani%C5%A1koji_Vikipedija
 https://lt.wikipedia.org/wiki/Komodas
@@ -21575,6 +21655,7 @@ https://mirrormirror.uk.com/mirror-mirror/
 https://mirrormirror.uk.com/privacy-policy/
 https://mirrormirror.uk.com/wp-content/uploads/2025/07/Mirror-Mirror-Bridal-Boutique_London-9679.jpg
 https://mirrormirror.uk.com/wp-content/uploads/2025/07/Mirror-Mirror-Bridal-Boutique_London-9709.jpg
+https://missingpersons.icrc.org/index.php/library/study-enforced-or-involuntary-disappearances-and-economic-social-and-cultural-rights
 https://mit.edu/
 https://mitchells.uk.com/
 https://mitchells.uk.com/about
@@ -21658,10 +21739,12 @@ https://ml.wikipedia.org/wiki/%E0%B4%B5%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B
 https://ml.wikipedia.org/wiki/%E0%B4%B5%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%AA%E0%B5%80%E0%B4%A1%E0%B4%BF%E0%B4%AF:%E0%B4%B8%E0%B5%8D%E0%B4%B5%E0%B4%BE%E0%B4%97%E0%B4%A4%E0%B4%82_(Welcome)
 https://ml.wikipedia.org/wiki/%E0%B4%B5%E0%B5%BC%E0%B4%97%E0%B5%8D%E0%B4%97%E0%B4%82:%E0%B4%AA%E0%B5%8D%E0%B4%B0%E0%B4%A7%E0%B4%BE%E0%B4%A8_%E0%B4%B5%E0%B4%BF%E0%B4%B7%E0%B4%AF%E0%B4%99%E0%B5%8D%E0%B4%99%E0%B4%B3%E0%B5%81%E0%B4%9F%E0%B5%86_%E0%B4%B5%E0%B5%BC%E0%B4%97%E0%B5%8D%E0%B4%97%E0%B5%80%E0%B4%95%E0%B4%B0%E0%B4%A3%E0%B4%82
 https://ml.wikiquote.org/wiki/%E0%B4%B5%E0%B5%BC%E0%B4%97%E0%B5%8D%E0%B4%97%E0%B4%82:%E0%B4%AA%E0%B4%B4%E0%B4%9E%E0%B5%8D%E0%B4%9A%E0%B5%8A%E0%B4%B2%E0%B5%8D%E0%B4%B2%E0%B5%81%E0%B4%95%E0%B5%BE
+https://ml.wikiquote.org/wiki/%E0%B4%B5%E0%B5%BC%E0%B4%97%E0%B5%8D%E0%B4%97%E0%B4%82:%E0%B4%AA%E0%B5%8D%E0%B4%B0%E0%B4%A7%E0%B4%BE%E0%B4%A8_%E0%B4%B5%E0%B4%BF%E0%B4%B7%E0%B4%AF%E0%B4%99%E0%B5%8D%E0%B4%99%E0%B4%B3%E0%B5%81%E0%B4%9F%E0%B5%86_%E0%B4%B5%E0%B5%BC%E0%B4%97%E0%B5%8D%E0%B4%97%E0%B5%80%E0%B4%95%E0%B4%B0%E0%B4%A3%E0%B4%82
 https://ml.wikiquote.org/wiki/Special:SpecialPages
 https://ml.wikisource.org/wiki/Special:SpecialPages
 https://ml.wikivoyage.org/wiki/%E0%B4%B5%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%AF%E0%B4%BE%E0%B4%A4%E0%B5%8D%E0%B4%B0:%E0%B4%AF%E0%B4%BE%E0%B4%A4%E0%B5%8D%E0%B4%B0%E0%B4%BE_%E0%B4%B8%E0%B4%AD
 https://mn.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D0%B0:%D0%A2%D0%B0%D0%BD%D0%B8%D0%BB%D1%86%D1%83%D1%83%D0%BB%D0%B3%D0%B0
+https://mn.wikipedia.org/wiki/%D0%9E%D1%80%D0%BB%D0%BE%D0%B3%D1%8B%D0%BD_%D1%82%D1%8D%D0%B3%D1%88_%D0%B1%D1%83%D1%81_%D0%B1%D0%B0%D0%B9%D0%B4%D0%BB%D1%8B%D0%BD_%D0%B8%D0%BB%D1%82%D0%B3%D1%8D%D0%BB%D1%86%D2%AF%D2%AF%D1%80
 https://mn.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB:%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D0%BA
 https://mn.wikipedia.org/wiki/%D0%A5%D0%B8%D0%BC%D0%B8%D0%B9%D0%BD_%D1%82%D1%8D%D0%BC%D0%B4%D1%8D%D0%B3
 https://mn.wikipedia.org/wiki/%D0%A7%D3%A9%D0%BB%D3%A9%D3%A9%D1%82_%D0%B0%D0%B3%D1%83%D1%83%D0%BB%D0%B3%D0%B0
@@ -21823,6 +21906,7 @@ https://ms.wikipedia.org/wiki/Wikipedia:Pertemuan
 https://ms.wikipedia.org/wiki/Wikipedia:Selamat_datang
 https://ms.wikipedia.org/wiki/Wikipedia:Senarai_dasar
 https://ms.wikipedia.org/wiki/Wikipedia:Senarai_pilihan
+https://ms.wikipedia.org/wiki/Wikipedia:Soalan-soalan_lazim
 https://ms.wikipedia.org/wiki/Wikipedia:Tutorial_(versi_lama)/Menyunting
 https://ms.wikisource.org/wiki/Laman_Utama
 https://ms.wikisource.org/wiki/Special:SpecialPages
@@ -21926,6 +22010,7 @@ https://myspace.com/article/2016/12/29/atmosphere-slug-end-of-year-interview
 https://myspace.com/article/2016/12/5/gin-wigmore-end-of-year-interview
 https://myspace.com/article/2016/12/7/bridgit-mendler-end-of-year-interview
 https://myspace.com/article/2016/12/9/year-12017-mikes-favorite-things-on-the-innerwebs
+https://myspace.com/article/2016/7/13/chocolate-puma-dance-tracks-playlist
 https://myspace.com/article/2016/8/11/warped-tour-yellowcard-nfg-waka-flocka-live-gallery
 https://myspace.com/article/2016/8/17/sigala-new-summer-roadtrip-playlist
 https://myspace.com/article/2016/8/4/star-trek-convention-crowdsurfing
@@ -22266,6 +22351,7 @@ https://news.ameba.jp/category/blog/
 https://news.apache.org/
 https://news.apache.org/foundation/entry/introducing-the-asfs-new-logo
 https://news.apache.org/newsletter
+https://news.berkeley.edu/2025/09/16/what-counts-as-asian-american-literature-anyway/
 https://news.berkeley.edu/2026/12/21/at-winter-commencement-2026-graduates-are-encouraged-to-honor-their-kuleana-and-illuminate-others/
 https://news.berkeley.edu/2026/12/21/children-keep-exploring-even-when-their-curiosity-costs-them/
 https://news.berkeley.edu/2026/12/21/six-ways-to-navigate-tricky-holiday-conversations-from-a-uc-berkeley-philosopher/
@@ -22522,6 +22608,7 @@ https://nl.wikipedia.org/w/index.php?action=edit&title=Portaal%3APolitiek
 https://nl.wikipedia.org/w/index.php?action=edit&title=Portaal%3AVogels
 https://nl.wikipedia.org/w/index.php?action=history&title=Hoofdpagina
 https://nl.wikipedia.org/w/index.php?action=history&title=Overleg%3AHoofdpagina
+https://nl.wikipedia.org/w/index.php?action=history&title=Overleg_portaal%3APolitiek
 https://nl.wikipedia.org/w/index.php?action=history&title=Portaal%3ANavigatie
 https://nl.wikipedia.org/w/index.php?action=info&title=Bestand%3APanoramic_view_of_Machu_Picchu.jpg
 https://nl.wikipedia.org/w/index.php?action=info&title=Hoofdpagina
@@ -23030,6 +23117,7 @@ https://ntbm.bandcamp.com/track/kung-fu-guy?from=radio_show
 https://ntlddata.com/tld/club
 https://ntlddata.com/tld/work
 https://ntlddata.com/tld/xyz
+https://ntlddata.com/tld/xyz?dir=desc&range=1y&sort=total_domains
 https://ntlddata.com/tld/xyz?range=1y
 https://ntp.org/
 https://nup.wikipedia.org/w/index.php?returnto=Free+content&title=Kayin%3ACreateAccount
@@ -23306,6 +23394,7 @@ https://openai.com/index/building-an-early-warning-system-for-llm-aided-biologic
 https://openai.com/index/building-chatgpt-ad-stack/
 https://openai.com/index/built-to-benefit-everyone-our-plan/
 https://openai.com/index/chatgpt-financial-services-updates/
+https://openai.com/index/chatgpt-study-mode/
 https://openai.com/index/chatham-financial/
 https://openai.com/index/creating-new-simulations-black-holes/
 https://openai.com/index/cycling-across-antarctica/
@@ -23423,6 +23512,7 @@ https://optimizely.com/
 https://optout.aboutads.info/?c=3&lang=en
 https://optout.sensic.net/optout.html?l=de
 https://or.wikipedia.org/w/index.php?returnto=%E0%AC%89%E0%AC%87%E0%AC%95%E0%AC%BF%E0%AC%AA%E0%AC%BF%E0%AC%A1%E0%AC%BC%E0%AC%BF%E0%AC%86%3A%E0%AC%B6%E0%AC%BF%E0%AC%95%E0%AD%8D%E0%AC%B7%E0%AC%A3%2FEditing&title=%E0%AC%AC%E0%AC%BF%E0%AC%B6%E0%AD%87%E0%AC%B7%3A%E0%AC%B8%E0%AC%AD%E0%AD%8D%E0%AD%9F%E0%AC%B2%E0%AC%97%E0%AC%87%E0%AC%A8
+https://or.wikipedia.org/w/index.php?returnto=%E0%AC%89%E0%AC%87%E0%AC%95%E0%AC%BF%E0%AC%AA%E0%AC%BF%E0%AC%A1%E0%AC%BC%E0%AC%BF%E0%AC%86%3A%E0%AC%B6%E0%AC%BF%E0%AC%95%E0%AD%8D%E0%AC%B7%E0%AC%A3&title=%E0%AC%AC%E0%AC%BF%E0%AC%B6%E0%AD%87%E0%AC%B7%3A%E0%AC%B8%E0%AC%AD%E0%AD%8D%E0%AD%9F%E0%AC%B2%E0%AC%97%E0%AC%87%E0%AC%A8
 https://or.wikipedia.org/w/index.php?returnto=%E0%AC%89%E0%AC%87%E0%AC%95%E0%AC%BF%E0%AC%AA%E0%AC%BF%E0%AC%A1%E0%AC%BC%E0%AC%BF%E0%AC%86%3AReference+desk&title=%E0%AC%AC%E0%AC%BF%E0%AC%B6%E0%AD%87%E0%AC%B7%3A%E0%AC%B8%E0%AC%AD%E0%AD%8D%E0%AD%9F%E0%AC%B2%E0%AC%97%E0%AC%87%E0%AC%A8
 https://or.wikipedia.org/wiki/%E0%AC%89%E0%AC%87%E0%AC%95%E0%AC%BF%E0%AC%AA%E0%AC%BF%E0%AC%A1%E0%AC%BC%E0%AC%BF%E0%AC%86:%E0%AC%9A%E0%AC%BE%E0%AC%9F%E0%AC%B8%E0%AC%AD%E0%AC%BE
 https://or.wikipedia.org/wiki/%E0%AC%89%E0%AC%87%E0%AC%95%E0%AC%BF%E0%AC%AA%E0%AC%BF%E0%AC%A1%E0%AC%BC%E0%AC%BF%E0%AC%86:%E0%AC%B6%E0%AC%BF%E0%AC%95%E0%AD%8D%E0%AC%B7%E0%AC%A3
@@ -23723,6 +23813,7 @@ https://pikabu.ru/tag/%D0%9F%D0%BE%D0%B7%D0%B8%D1%82%D0%B8%D0%B2/hot
 https://pikabu.ru/tag/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0
 https://pikabu.ru/tag/%D0%A0%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%B5%D0%BB/hot
 https://pikabu.ru/tag/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F/hot
+https://pikabu.ru/tag/%D0%A1%D0%9C%D0%98%20%D0%B8%20%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B0/hot
 https://pikabu.ru/tag/%D0%A1%D0%B5%D0%BB%D0%BE/hot
 https://pikabu.ru/tag/%D0%A1%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/hot
 https://pikabu.ru/tag/%D0%A1%D0%BC%D0%B5%D1%85%20%28%D1%80%D0%B5%D0%B0%D0%BA%D1%86%D0%B8%D1%8F%29/hot
@@ -24504,6 +24595,7 @@ https://profiles.wordpress.org/kikuyama/
 https://profiles.wordpress.org/matt/
 https://profiles.wordpress.org/mghco/
 https://profiles.wordpress.org/ngtran73/
+https://profiles.wordpress.org/nickduncan/
 https://profiles.wordpress.org/pelentak/
 https://profiles.wordpress.org/talhamunir601/
 https://profiles.wordpress.org/w3bdsgn/
@@ -24771,10 +24863,12 @@ https://promokod.pikabu.ru/shops/letu
 https://promokod.pikabu.ru/shops/lifemart
 https://promokod.pikabu.ru/shops/magnit-info
 https://promokod.pikabu.ru/shops/megafon
+https://promokod.pikabu.ru/shops/megasimka
 https://promokod.pikabu.ru/shops/mir-sushi
 https://promokod.pikabu.ru/shops/mvideo
 https://promokod.pikabu.ru/shops/niyama
 https://promokod.pikabu.ru/shops/ostrovok
+https://promokod.pikabu.ru/shops/pazolini
 https://promokod.pikabu.ru/shops/perekrestok
 https://promokod.pikabu.ru/shops/perekrestok-dostavka
 https://promokod.pikabu.ru/shops/practicum-yandex
@@ -25569,6 +25663,7 @@ https://roller.apache.org/
 https://roma.corriere.it/
 https://romapreslitsky.itch.io/on-the-frequency-of-my-memory
 https://room.rakuten.co.jp/room_3234490a8a/items
+https://room.rakuten.co.jp/room_4a119f4e83/1700189493853758
 https://room.rakuten.co.jp/room_4a119f4e83/1700400804575245?scid=room_influencer_html
 https://room.rakuten.co.jp/room_riona0777?scid=we_rom_iphoneapp_mr_others
 https://root-servers.net/
@@ -25619,6 +25714,7 @@ https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D
 https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2,_%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_(%D1%81%D0%B2%D1%8F%D0%B7%D0%B8%D1%81%D1%82)
 https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%BF%D0%BE%D0%BB%D1%83%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2_%D0%9C%D0%B8%D1%87%D0%B8%D0%B3%D0%B0%D0%BD%D0%B0
 https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%C2%AB%D0%9A%D0%BE%D0%B1%D1%80%D0%B0%C2%BB
+https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BE_(%D1%8F%D0%B7%D1%8B%D0%BA)
 https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BC%D0%B0%D0%BA%D0%B8
 https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB:%D0%98%D0%B7%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5_%D1%81%D0%BE%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D0%B5
 https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB:%D0%9C%D0%B0%D1%80%D0%BE%D0%BA%D0%BA%D0%BE
@@ -26121,9 +26217,11 @@ https://shop.mts.ru/actions/
 https://shop.mts.ru/catalog/smartfony
 https://shop.mts.ru/catalog/smartfony/apple/iphone-18-pro-max/
 https://shop.mts.ru/promo/skidki-na-smartfony-do-40/
+https://shop.mts.ru/promo/tovary-dlya-biznesa/
 https://shop.mts.ru/promo/tv-i-aksessuary/
 https://shop.mts.ru/promo/umnyj-dom/
 https://shop.pbs.org/
+https://shop.pbs.org/collections/pixelated
 https://shop.repubblica.it/repubblica/abbonati/all/snodo25/ATP_SNODO25/all
 https://shop.un.org/site-search?f%5B0%5D=product_type%3Aproduct_merchandise&items_per_page=20&search_api_fulltext=actnow
 https://shop.vivo.com.cn/product/10085237
@@ -26233,6 +26331,7 @@ https://sl.wikipedia.org/wiki/Posebno:KajSePovezujeSem/Glavna_stran
 https://sl.wikipedia.org/wiki/Posebno:NewPages
 https://sl.wikipedia.org/wiki/Posebno:Recentchanges
 https://sl.wikipedia.org/wiki/Predloga:Izbrano
+https://sl.wikipedia.org/wiki/Sistematika
 https://sl.wikipedia.org/wiki/Skaka%C4%8D_(%C5%A1ah)
 https://sl.wikipedia.org/wiki/Slika:Tang-xuanzong.jpg
 https://sl.wikipedia.org/wiki/Wikipedija:%C4%8Carovnik_za_%C4%8Dlanke
@@ -26996,6 +27095,7 @@ https://sourceforge.net/software/single-sign-on/
 https://sourceforge.net/software/single-sign-on/?categories=compliance
 https://sourceforge.net/software/single-sign-on/?feature_single-sign-on=Policy+Management
 https://sourceforge.net/software/social-media-advertising/
+https://sourceforge.net/software/social-media-advertising/chromebook/
 https://sourceforge.net/software/supply-side-platforms-ssp/
 https://sourceforge.net/software/supply-side-platforms-ssp/?categories=field-service-management
 https://sourceforge.net/software/team-management/?feature_collaboration=Calendar+Management
@@ -27010,6 +27110,7 @@ https://sourceforge.net/software/web-analytics/?categories=location-intelligence
 https://sourceforge.net/software/web-servers/
 https://sourceforge.net/software/web-servers/?categories=data-management
 https://sourceforge.net/software/web-servers/?company_sizes=1001-5000
+https://sourceforge.net/software/web-servers/for-freelance/?categories=data-management
 https://sourceforge.net/software/website-visitor-identification/?categories=session-replay
 https://sourceforge.net/software/wifi-analyzers/
 https://sourceforge.net/support
@@ -27100,6 +27201,7 @@ https://spreadprivacy.com/ai-privacy-survey-aug26/
 https://spreadprivacy.com/author/ben/
 https://spreadprivacy.com/author/dax/
 https://spreadprivacy.com/people-taking-action-on-privacy/
+https://spreadprivacy.com/pro-subscription/
 https://spreadprivacy.com/search-preference-menu-duckduckgo-elimination/
 https://spreadprivacy.com/searchact/
 https://spreadprivacy.com/tag/device-privacy-tips/
@@ -27216,6 +27318,7 @@ https://sq.wikipedia.org/wiki/Ndihm%C3%AB:Votomati
 https://sq.wikipedia.org/wiki/Nj%C3%ABsia_administrative_Kuman
 https://sq.wikipedia.org/wiki/P%C3%ABrdoruesi:MajavahBot
 https://sq.wikipedia.org/wiki/P%C3%ABrdoruesi:Qendrimi15
+https://sq.wikipedia.org/wiki/P%C3%ABrdoruesi_diskutim:MajavahBot
 https://sq.wikipedia.org/wiki/Skeda:New_Year_2016_in_the_city_of_Helsinki.jpg
 https://sq.wikipedia.org/wiki/Skeda:Viti_i_ri_ne_Prishtine.jpg
 https://sq.wikipedia.org/wiki/Special:Recentchanges
@@ -27422,6 +27525,7 @@ https://stat.ameba.jp/user_images/20261219/21/unagimama-blog/2d/e0/j/o1080140215
 https://stat.ameba.jp/user_images/20261220/22/chunta-2011/7a/7f/p/o0600045015853742732.png
 https://stat.ameba.jp/user_images/20261220/22/chunta-2011/86/c5/p/o0600045015853742671.png
 https://stat.ameba.jp/user_images/20261222/20/haruharuko3/5f/38/p/o0591048215854295333.png
+https://stat.ameba.jp/user_images/20261223/21/kyupin/9a/87/j/o4032302415854619812.jpg
 https://stat.ameba.jp/user_images/20261223/22/chunta-2011/a8/1b/j/o0600044015854639357.jpg
 https://stat.ameba.jp/user_images/20261223/23/fox0909/e7/c1/j/o0992132315854653874.jpg
 https://stat.ameba.jp/user_images/20261223/23/fox0909/fa/f9/j/o1080143915854653843.jpg
@@ -29196,6 +29300,7 @@ https://telegram.org/blog/welcome-messages-buttons-TG-13/ms?setln=fr
 https://telegram.org/blog/welcome-messages-buttons-TG-13/ms?setln=kk
 https://telegram.org/blog/welcome-messages-buttons-TG-13/pt-br
 https://telegram.org/blog/welcome-messages-buttons-TG-13/pt-br?setln=de
+https://telegram.org/blog/welcome-messages-buttons-TG-13/pt-br?setln=uk
 https://telegram.org/blog/welcome-messages-buttons-TG-13/tr
 https://telegram.org/blog/welcome-messages-buttons-TG-13/tr?setln=fr
 https://telegram.org/blog/welcome-messages-buttons-TG-13?setln=ar
@@ -29299,6 +29404,7 @@ https://th.faphouse.com/vr
 https://th.wikipedia.org/w/index.php?id=13323366&page=%E0%B9%80%E0%B8%99%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AB%E0%B8%B2%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94&title=%E0%B8%9E%E0%B8%B4%E0%B9%80%E0%B8%A8%E0%B8%A9%3A%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B4%E0%B8%87&wpFormIdentifier=titleform
 https://th.wikipedia.org/w/index.php?oldid=10673008&title=%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%3A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8
 https://th.wikipedia.org/w/index.php?returnto=%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%B2&title=%E0%B8%9E%E0%B8%B4%E0%B9%80%E0%B8%A8%E0%B8%A9%3A%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B5%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88
+https://th.wikipedia.org/w/index.php?title=%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%3A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8&useparsoid=0
 https://th.wikipedia.org/wiki/
 https://th.wikipedia.org/wiki/%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%B2
 https://th.wikipedia.org/wiki/%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B8%81%E0%B8%B0%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%9B%E0%B8%B0%E0%B9%82%E0%B8%AD
@@ -29414,6 +29520,7 @@ https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Portrait_assis_de_l%27e
 https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Portrait_assis_de_l%27empereur_Ming_Taizu.jpg/3840px-Portrait_assis_de_l%27empereur_Ming_Taizu.jpg
 https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Coronavirus_patients_at_the_Imam_Khomeini_Hospital_in_Tehran%2C_Iran--1_March_2020.jpg/330px-Coronavirus_patients_at_the_Imam_Khomeini_Hospital_in_Tehran%2C_Iran--1_March_2020.jpg
 https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Commons-emblem-notice.svg/60px-Commons-emblem-notice.svg.png
+https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Replacement_filing_cabinet.svg/500px-Replacement_filing_cabinet.svg.png
 https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Map_of_the_geographic_region_of_Anatolia.png/1280px-Map_of_the_geographic_region_of_Anatolia.png
 https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Map_of_the_geographic_region_of_Anatolia.png/3840px-Map_of_the_geographic_region_of_Anatolia.png
 https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Supplies_being_unloaded_from_a_ship_at_the_Mulberry_artificial_harbour_at_Arromanches_in_Normandy%2C_July_1944._B7231.jpg/250px-Supplies_being_unloaded_from_a_ship_at_the_Mulberry_artificial_harbour_at_Arromanches_in_Normandy%2C_July_1944._B7231.jpg
@@ -30127,6 +30234,7 @@ https://ubuntu.com/chisel/docs/latest/
 https://ubuntu.com/chisel/docs/latest/contribute-to-documentation/
 https://ubuntu.com/chisel/docs/latest/how-to/install-chisel/
 https://ubuntu.com/chisel/docs/latest/how-to/install-pro-package-slices/
+https://ubuntu.com/chisel/docs/latest/reference/chisel-releases/
 https://ubuntu.com/chisel/docs/latest/reference/chisel-releases/chisel.yaml/
 https://ubuntu.com/chisel/docs/latest/reference/manifest/
 https://ubuntu.com/cloud/public-cloud
@@ -30215,6 +30323,7 @@ https://ubuntu.com/what-is-enterprise-linux
 https://ubuntu.com/wsl
 https://ubuntu.com/wsl/install
 https://ubuntu.com/wsl/organizations
+https://ubuntucommunity.s3.dualstack.us-east-2.amazonaws.com/original/3X/0/b/0b02a501c716843890ba9f496d53e57cd9d47bf2.png
 https://ui-dns.com/
 https://ui.com/
 https://ui.com/physical-security
@@ -30774,6 +30883,7 @@ https://vec.wikipedia.org/wiki/Wikipedia:Help_for_non-Venetian_speakers
 https://vec.wikipedia.org/wiki/Wikipedia:Wikipedian
 https://vec.wikisource.org/wiki/Categoria:Categorie
 https://vec.wikisource.org/wiki/Categoria:Poesie
+https://vec.wiktionary.org/wiki/Wikisionario:Statisteghe
 https://vecdnlb.com/
 https://vedcdnlb.com/
 https://veff.itch.io/playdaw
@@ -30942,6 +31052,7 @@ https://vi.wikiquote.org/w/index.php?action=history&title=Mi%E1%BA%BFng_%C4%83n_
 https://vi.wikiquote.org/w/index.php?action=history&title=Trang_Ch%C3%ADnh
 https://vi.wikiquote.org/w/index.php?action=info&title=Mi%E1%BA%BFng_%C4%83n_l%C3%A0_mi%E1%BA%BFng_nh%E1%BB%A5c
 https://vi.wikiquote.org/w/index.php?action=info&title=Th%E1%BB%83_lo%E1%BA%A1i%3AT%C3%A1c_ph%E1%BA%A9m_v%C4%83n_h%E1%BB%8Dc
+https://vi.wikiquote.org/w/index.php?action=show-download-screen&page=C%C3%A1ch_m%E1%BA%A1ng_C%C3%B4ng_nghi%E1%BB%87p&title=%C4%90%E1%BA%B7c_bi%E1%BB%87t%3ADownloadAsPdf
 https://vi.wikiquote.org/w/index.php?action=show-download-screen&page=Th%E1%BB%83_lo%E1%BA%A1i%3AT%C3%A1c_ph%E1%BA%A9m_v%C4%83n_h%E1%BB%8Dc&title=%C4%90%E1%BA%B7c_bi%E1%BB%87t%3ADownloadAsPdf
 https://vi.wikiquote.org/w/index.php?oldid=63699&title=Trang_Ch%C3%ADnh
 https://vi.wikiquote.org/w/index.php?returnto=The+Mummy+Returns&title=%C4%90%E1%BA%B7c_bi%E1%BB%87t%3A%C4%90%C4%83ng_nh%E1%BA%ADp
@@ -31089,6 +31200,7 @@ https://violenceagainstchildren.un.org/ar
 https://violenceagainstchildren.un.org/ar/about-us/special-representative
 https://violenceagainstchildren.un.org/ar/article/celebrating-15-years-advocacy-key-achievements-and-next-steps
 https://vip.open.163.com/
+https://vip.open.163.com/courses/044696024D0C483EE1FAE80A2C7D4296/?p=pay_edit&pm=%E4%BB%8A%E6%97%A5%E6%8E%A8%E8%8D%90&pt=PC%E7%B2%BE%E5%93%81%E9%A6%96%E9%A1%B5&source=PC%E7%B2%BE%E5%93%81%E9%A6%96%E9%A1%B5-%E4%BB%8A%E6%97%A5%E6%8E%A8%E8%8D%90
 https://vip.open.163.com/courses/ADAF99475B90D90752677462E240F435/?p=pay_edit&pm=%E4%BB%8A%E6%97%A5%E6%8E%A8%E8%8D%90&pt=PC%E7%B2%BE%E5%93%81%E9%A6%96%E9%A1%B5&source=PC%E7%B2%BE%E5%93%81%E9%A6%96%E9%A1%B5-%E4%BB%8A%E6%97%A5%E6%8E%A8%E8%8D%90
 https://virginm.net/
 https://vis.gl/
@@ -31878,6 +31990,7 @@ https://wordpress.org/themes/astra/
 https://wordpress.org/themes/commercial/
 https://wordpress.org/themes/hello-biz/
 https://wordpress.org/themes/hello-elementor/
+https://wordpress.org/themes/mine-export-master/
 https://wordpress.org/themes/page/49/
 https://wordpress.org/themes/tags/full-site-editing/
 https://wordpress.slack.com/archives/C08QK4V94AF
@@ -31932,6 +32045,7 @@ https://worldbank.org/
 https://worldinvestmentforum.unctad.org/
 https://worldnic.com/
 https://wp.cloud/
+https://wp.cloud/2026-wordpress-hosting-benchmarks/
 https://wp.com/
 https://wp.me/Pf2acb-13
 https://wp.me/chatgpt
@@ -31990,6 +32104,7 @@ https://wswebcdn.com/
 https://wuu.wikipedia.org/w/index.php?returnto=%E7%88%B1%E6%83%85%E7%89%87&title=Special%3A%E7%94%A8%E6%88%B7%E7%99%BB%E5%BD%95
 https://wuu.wikipedia.org/wiki/%E7%88%B1%E6%83%85%E7%89%87
 https://wuu.wikipedia.org/wiki/%E7%B1%B3%E6%B2%99%E9%84%A2%E7%BE%A4%E5%B2%9B
+https://wuu.wikipedia.org/wiki/Special:%E6%90%9C%E7%B4%A2
 https://www.11ty.dev/
 https://www.11ty.dev/docs/data-template-dir/
 https://www.11ty.dev/docs/pagination/
@@ -32303,6 +32418,7 @@ https://www.asus.com/laptops/for-work/all-series/filter?Spec=88
 https://www.asus.com/laptops/for-work/expertbook/asus-expertbook-b3-g2-14-intel/
 https://www.asus.com/laptops/for-work/expertbook/asus-expertbook-b5-flip-g2-14-intel/
 https://www.asus.com/laptops/for-work/expertbook/asus-expertbook-p3-g1-14-intel/
+https://www.asus.com/laptops/for-work/expertbook/asus-expertbook-p3-g2-16-amd/
 https://www.asus.com/microsite/gamebundle-amd/
 https://www.asus.com/mobile-handhelds/accessories/all-series/
 https://www.asus.com/mobile-handhelds/healthcare-solutions/all-series/
@@ -33550,6 +33666,7 @@ https://www.cpmstar.com/contact
 https://www.craigslist.org/
 https://www.creditkarma.ca/
 https://www.creditkarma.com/
+https://www.creditkarma.com/auth/logon
 https://www.creditkarma.com/auto/i
 https://www.creditkarma.com/auto/insurance/shop
 https://www.creditkarma.com/calculators/auto
@@ -33772,9 +33889,11 @@ https://www.drom.ru/electro/
 https://www.drom.ru/my_region/
 https://www.drom.ru/my_region/?set_region=29
 https://www.drom.ru/my_region/?set_region=40
+https://www.drom.ru/my_region/?set_region=50
 https://www.drom.ru/my_region/?set_region=7
 https://www.drom.ru/my_region/?set_region=83
 https://www.drom.ru/pdd/
+https://www.drom.ru/pdd/bilet_5/training/
 https://www.drom.ru/world/korea/
 https://www.drom.ru/world/korea/lamborghini/
 https://www.dropbox.com/
@@ -35077,6 +35196,7 @@ https://www.jetbrains.com/academy/organizations/
 https://www.jetbrains.com/air/ides/
 https://www.jetbrains.com/all/
 https://www.jetbrains.com/education/university-programs/
+https://www.jetbrains.com/legal/docs/toolbox/user/
 https://www.jetbrains.com/opensource/
 https://www.jetbrains.com/teamcity/
 https://www.jetbrains.com/teamcity/customers/gradle/
@@ -35212,6 +35332,7 @@ https://www.kleinanzeigen.de/s-kommunikation-funk/c408
 https://www.kleinanzeigen.de/s-kommunikation-funk/c408+global.farbe:sonstige
 https://www.kleinanzeigen.de/s-kommunikation-funk/c408+global.farbe:wei%C3%9F
 https://www.kleinanzeigen.de/s-kommunikation-funk/c408+kommunikation_funk.range_s:bis_1km
+https://www.kleinanzeigen.de/s-kommunikation-funk/c408+kommunikation_funk.range_s:ueber_30km+global.farbe:wei%C3%9F
 https://www.kleinanzeigen.de/s-motorraeder-roller-teile/brandenburg/c306l7711
 https://www.kleinanzeigen.de/s-motorraeder-roller-teile/c306
 https://www.kleinanzeigen.de/s-motorraeder-roller-teile/thueringen/c306l3548
@@ -35443,6 +35564,7 @@ https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.lin
 https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fmilmed&trk=organization_guest_main-feed-card_reshare-text
 https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fwordpressdevelopment&trk=organization_guest_main-feed-card-text
 https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fwordpressshowcase&trk=organization_guest_main-feed-card-text
+https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fmilitaryhealthsystem_baby-snuggles-are-the-best-new-babies-are-activity-7525933322968014848-aNoW&trk=public_post_comment-cta
 https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fmilitaryhealthsystem_military-health-system-professional-have-activity-7489012780742709249-DlWP&trk=public_post_feed-cta-banner-cta
 https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fmilitaryhealthsystem_openseason-healthcare-tricare-activity-7533945415935918082-qcu9&trk=public_post_like-cta
 https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fmilitaryhealthsystem_whether-you-are-just-starting-your-military-activity-7538585134695075840-g1ux&trk=public_post_social-actions-reactions
@@ -36239,6 +36361,7 @@ https://www.optimizely.com/company
 https://www.optimizely.com/company/life-at-optimizely
 https://www.optimizely.com/developers
 https://www.optimizely.com/legal/privacy-notice
+https://www.optimizely.com/products/
 https://www.oreilly.com/library/view/the-fraud-fighters/9798341660359/
 https://www.ornotbike.com/
 https://www.ornotbike.com/collections/bike-accessories
@@ -36303,6 +36426,7 @@ https://www.packtpub.com/en-us/product/learning-jquery-fourth-edition-9781782163
 https://www.packtpub.com/networking-and-servers/nginx-cookbook
 https://www.paho.org/en
 https://www.paho.org/en/dr-jarbas-barbosa-paho-who-director
+https://www.paho.org/en/pahowho/directors-speeches
 https://www.paho.org/en/stories/regional-stories
 https://www.paho.org/en/who-we-are
 https://www.paho.org/es/2026-diez-acontecimientos-que-marcaron-salud-americas
@@ -36748,6 +36872,7 @@ https://www.samltool.io/
 https://www.samsungcloud.com/
 https://www.sanjuandailystar.com/all-news/categories/local
 https://www.sanjuandailystar.com/post/doe-extends-emergency-powers-as-puerto-rico-braces-for-rising-energy-demand
+https://www.sciencedirect.com/
 https://www.sciencedirect.com/science/article/pii/S0148296320306615
 https://www.scmp.com/business/china-business/article/3338820/meow-or-never-chinas-pudgy-pets-spark-race-weight-loss-drugs
 https://www.scmp.com/news/people-culture/trending-china/article/3348735/wagyu-joss-paper-rise-pet-spirit-money-luxury-farewell-ceremonies-take-china-storm
@@ -36861,6 +36986,7 @@ https://www.spamhaus.org/blocklists/drop-fair-use-policy/
 https://www.spamhaus.org/cookie-policy/
 https://www.spamhaus.org/domain-reputation/
 https://www.spamhaus.org/faqs/
+https://www.spamhaus.org/faqs/dnsbl-usage/
 https://www.spamhaus.org/history/
 https://www.spamhaus.org/ip-reputation/
 https://www.spamhaus.org/privacy-notice/
@@ -36943,6 +37069,7 @@ https://www.spinmagazine.com/2026/06/pixies-40th-anniversary-reissues/
 https://www.spinmagazine.com/2026/07/311-talks-shop-on-lipps-service/
 https://www.spinmagazine.com/2026/09/dhani-harrison-nigel-godrich-dragonflies-new-band-feature/
 https://www.spinmagazine.com/2026/09/judah-and-the-lion-the-boys-are-back/
+https://www.spinmagazine.com/2026/10/horror-show-the-haunt-is-more-than-just-a-band-name/
 https://www.spinmagazine.com/2026/10/jerry-stahl-my-beat-was-the-off-beat/
 https://www.spinmagazine.com/2026/10/mondo-cozmo-jim-james/
 https://www.spinmagazine.com/2026/11/david-bowie-philip-copenhagen/
@@ -37103,6 +37230,7 @@ https://www.syncfusion.com/pages/blazor-competitive-upgrade/
 https://www.syncfusion.com/sales/pricing
 https://www.syncfusion.com/succinctly-free-ebooks
 https://www.syncfusion.com/succinctly-free-ebooks/jquery
+https://www.syncfusion.com/succinctly-free-ebooks/migrating-from-xamarindotforms-to-dotnet-maui-succinctly
 https://www.synology.com/knowledgebase/DSM/help/DSM/AdminCenter/connection_quickconnect
 https://www.t-online.de/
 https://www.t-online.de/finanzen/aktuelles/immobilien/
@@ -37693,6 +37821,7 @@ https://www.un.org/fr/
 https://www.un.org/fr/about-us/fraud-alert
 https://www.un.org/fr/about-us/frequently-asked-questions
 https://www.un.org/fr/about-us/history-of-the-un
+https://www.un.org/fr/about-us/history-of-the-un/san-francisco-conference
 https://www.un.org/fr/about-us/nobel-peace-prize
 https://www.un.org/fr/about-us/nobel-peace-prize/unhcr-1981
 https://www.un.org/fr/about-us/privacy-notice
@@ -37874,6 +38003,7 @@ https://www.un.org/zh/our-work/deliver-humanitarian-aid
 https://www.un.org/zh/our-work/official-languages
 https://www.un.org/zh/property-cards-by-og-global-category/27326/12972
 https://www.un.org/zh/property-cards-by-og-global-category/27326/12972?page=7
+https://www.unaids.org/en/contact
 https://www.unaids.org/en/resources/fact-sheet
 https://www.unaids.org/ru
 https://www.undp.org/
@@ -38181,6 +38311,7 @@ https://www.weebly.com/?lang=da_DK
 https://www.weebly.com/?lang=fr_CA
 https://www.weebly.com/?lang=ja_JP
 https://www.weebly.com/login
+https://www.weebly.com/pricing
 https://www.weebly.com/stories
 https://www.weebly.com/websites
 https://www.weebly.com/websites?lang=en_IE
@@ -38458,6 +38589,7 @@ https://www.worldbank.org/en/news/press-release/2026/09/17/world-bank-group-mobi
 https://www.worldbank.org/en/programs/sdgs-2030-agenda
 https://www.worldbank.org/ext/en/careers
 https://www.worldbank.org/ext/en/careers/career-paths
+https://www.worldbank.org/ext/en/where-we-work
 https://www.worldcat.org/oclc/1123677503
 https://www.worldhumanitarianday.org/ar
 https://www.wowtv.de/live-sport
@@ -38525,6 +38657,7 @@ https://www.xnxx.com/tags
 https://www.xnxx.com/tags/d
 https://www.xvideos.com/
 https://www.xvideos.com/?k=doctor&top=
+https://www.xvideos.com/?k=hardcore&top=
 https://www.xvideos.com/account/create
 https://www.xvideos.com/anallover3313
 https://www.xvideos.com/c/Big_Cock-34
@@ -38646,6 +38779,7 @@ https://www.ys7.com/item/790844.html
 https://www.ys7.com/item/886662.html?from=&position=tab
 https://www.ys7.com/topic/20221124sxtzty.html
 https://www.ys7.com/topic/20221124zwszty.html
+https://www.yubico.com/careers/
 https://www.yubico.com/products/yubikey-passkey-enabler/
 https://www.yubico.com/resource-categories/webinars/
 https://www.yubico.com/yubico-and-duckduckgo/
@@ -38666,6 +38800,7 @@ https://x.com/ASFCloudberry
 https://x.com/AppLovin
 https://x.com/BenLamm
 https://x.com/BowTiedQilin/status/1497602628410388480
+https://x.com/Chris449004/status/2138055246580682897
 https://x.com/ClimStefan/status/2097329799593119761
 https://x.com/EA
 https://x.com/ForterGlobal
@@ -39128,6 +39263,7 @@ https://xhamster46.desi/pornstars/all/categories/dildo
 https://xhamster46.desi/pornstars/all/categories/femdom
 https://xhamster46.desi/pornstars/all/categories/granny/4k
 https://xhamster46.desi/pornstars/all/countries
+https://xhamster46.desi/pornstars/all/countries/cz
 https://xhamster46.desi/pornstars/crystal-clark
 https://xhamster46.desi/pornstars/dani-daniels
 https://xhamster46.desi/pornstars/hannah-brooks-uk
