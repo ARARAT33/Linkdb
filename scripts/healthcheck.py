@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""Validate SpiderNet source, metadata, JSONL parts and index references."""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+LINKS = DATA / "c" / "links"
+INDEX = DATA / "index.json"
+
+
+def atomic_json(path: Path, value: object) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp = path.with_name(path.name + ".tmp")
+    temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    os.replace(temp, path)
+
+
+def load_json(path: Path):
+    with path.open("r", encoding="utf-8") as stream:
+        return json.load(stream)
+
+
+def rebuild_index() -> dict:
+    runs = []
+    legacy = LINKS / "legacy-migration.done"
+    if legacy.exists():
+        details = load_json(legacy)
+        runs.append({
+            "run_id": "legacy-before-chunking",
+            "date_utc": "2027-01-01",
+            "new_urls": int(details.get("records", 0)),
+            "parts": details.get("parts", []),
+            "source": "migrated legacy crawl data",
+        })
+    if LINKS.exists():
+        for manifest_path in sorted(LINKS.glob("*/manifest.json")):
+            manifest = load_json(manifest_path)
+            if not isinstance(manifest, dict) or not manifest.get("run_id"):
+                raise ValueError(f"Invalid crawl manifest: {manifest_path.relative_to(ROOT)}")
+            runs.append(manifest)
+    if not runs:
+        raise ValueError("Cannot rebuild data/index.json: no crawl manifests exist")
+    return {
+        "format": "spidernet-jsonl-parts-v1",
+        "updated_at_utc": max((r.get("generated_at_utc", "") for r in runs), default=""),
+        "storage": "data/c/links/",
+        "runs": runs,
+    }
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--repair", action="store_true", help="safely rebuild missing or invalid index metadata")
+    args = parser.parse_args()
+    errors = []
+    repaired = []
+
+    DATA.mkdir(parents=True, exist_ok=True)
+    LINKS.mkdir(parents=True, exist_ok=True)
+
+    # Compile source without creating __pycache__ files.
+    for path in sorted((ROOT / "scripts").glob("*.py")):
+        try:
+            compile(path.read_text(encoding="utf-8"), str(path), "exec")
+        except Exception as exc:
+            errors.append(f"Python syntax: {path.relative_to(ROOT)}: {exc}")
+
+    # Validate JSON metadata. The index is handled separately for safe repair.
+    for path in sorted(DATA.rglob("*.json")):
+        if path == INDEX:
+            continue
+        try:
+            load_json(path)
+        except Exception as exc:
+            errors.append(f"Invalid JSON {path.relative_to(ROOT)}: {exc}")
+
+    index = None
+    try:
+        index = load_json(INDEX)
+        if not isinstance(index, dict) or not isinstance(index.get("runs"), list):
+            raise ValueError("index must be an object containing a runs array")
+    except Exception as exc:
+        if args.repair:
+            try:
+                index = rebuild_index()
+                atomic_json(INDEX, index)
+                repaired.append("Rebuilt data/index.json from existing crawl manifests")
+            except Exception as repair_exc:
+                errors.append(f"Index repair failed: {repair_exc}")
+        else:
+            errors.append(f"Invalid index: {exc}")
+
+    if index is not None:
+        for run in index.get("runs", []):
+            if not isinstance(run, dict):
+                errors.append("Index contains a non-object run entry")
+                continue
+            for relative in run.get("parts", []):
+                target = ROOT / relative
+                if not target.is_file():
+                    errors.append(f"Missing indexed part: {relative}")
+                elif target.stat().st_size == 0:
+                    errors.append(f"Empty indexed part: {relative}")
+
+    # Validate records without rewriting or deleting any crawl data.
+    for path in sorted(LINKS.rglob("*.jsonl")):
+        try:
+            with path.open("r", encoding="utf-8") as stream:
+                for line_number, line in enumerate(stream, 1):
+                    if not line.strip():
+                        errors.append(f"Blank JSONL line: {path.relative_to(ROOT)}:{line_number}")
+                        continue
+                    try:
+                        row = json.loads(line)
+                        if not isinstance(row, dict) or not isinstance(row.get("url"), str):
+                            raise ValueError("record must be an object with a string url")
+                    except Exception as exc:
+                        errors.append(f"Invalid JSONL {path.relative_to(ROOT)}:{line_number}: {exc}")
+                        break
+        except Exception as exc:
+            errors.append(f"Cannot read JSONL {path.relative_to(ROOT)}: {exc}")
+
+    for item in repaired:
+        print(f"REPAIRED: {item}")
+    if errors:
+        print("SpiderNet health check failed:")
+        for item in errors:
+            print(f"ERROR: {item}")
+        return 1
+    print("SpiderNet health check passed: Python, JSON, JSONL and index references are valid.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
