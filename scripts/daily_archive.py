@@ -28,6 +28,13 @@ def main():
         for path in files:
             arc=path.relative_to(ROOT).as_posix()
             z.write(path,arc)
+    # Verify the completed ZIP before computing its checksum or uploading it.
+    with zipfile.ZipFile(out,"r") as archive:
+        bad_member=archive.testzip()
+        if bad_member is not None:
+            raise RuntimeError(f"ZIP integrity check failed at {bad_member}")
+        if len(archive.namelist()) != len(files):
+            raise RuntimeError("ZIP file count does not match the source directory")
     with out.open("rb") as f:
         for chunk in iter(lambda:f.read(1024*1024),b""):
             digest.update(chunk); total+=len(chunk)
