@@ -8,7 +8,7 @@ import json
 import os
 from pathlib import Path
 import re
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -193,7 +193,32 @@ def main() -> int:
         validate_ledger(DATA / filename, "url", args.repair, errors, repaired)
     validate_ledger(DATA / "seen_hashes.txt", "hash", args.repair, errors, repaired)
 
-    # Validate every JSONL record in the data tree without rewriting immutable records.
+    # Validate JSONL records. Repair legacy raw spaces/Unicode in URLs by percent-encoding
+    # them and recalculating the URL hash; preserve every record and all unrelated fields.
+    # Immutable migrated parts are never rewritten.
+    preserved_legacy_bad_urls = 0
+    repaired_jsonl_urls = 0
+    for path in sorted(DATA.rglob("*.jsonl")):
+        temporary = path.with_name(path.name + ".repair.tmp")
+        changed = False
+        try:
+            with path.open("r", encoding="utf-8") as stream, temporary.open("w", encoding="utf-8", newline="") as output:
+                for line_number, line in enumerate(stream, 1):
+                    if not line.strip():
+                        errors.append(f"Blank JSONL line: {path.relative_to(ROOT)}:{line_number}")
+                        output.write(line)
+                        continue
+                    try:
+                        row = json.loads(line)
+                        if not isinstance(row, dict) or not isinstance(row.get("url"), str):
+                            raise ValueError("record must be an object with a string url")
+                        if not valid_url_line(row["url"]):
+                            if "legacy-before-chunking" in path.parts:
+                                preserved_legacy_bad_urls += 1
+                            elif args.repair:
+                                # Spaces, line breaks and raw Unicode are legal URL data only
+                                # after percent-encoding; keep URL delimiters and existing escapes.
+                                candidate = quote(row["url"], safe=":/?#[]@!    # Validate every JSONL record in the data tree without rewriting immutable records.
     preserved_legacy_bad_urls = 0
     for path in sorted(DATA.rglob("*.jsonl")):
         try:
@@ -221,6 +246,40 @@ def main() -> int:
                         break
         except Exception as exc:
             errors.append(f"Cannot read JSONL {path.relative_to(ROOT)}: {exc}")
+'()*+,;=%")
+                                if valid_url_line(candidate):
+                                    row["url"] = candidate
+                                    if row.get("url_sha256"):
+                                        row["url_sha256"] = hashlib.sha256(candidate.encode("utf-8")).hexdigest()
+                                    output.write(json.dumps(row, ensure_ascii=False) + "\\n")
+                                    changed = True
+                                    repaired_jsonl_urls += 1
+                                    continue
+                                errors.append(f"Invalid URL in {path.relative_to(ROOT)}:{line_number}")
+                            else:
+                                errors.append(f"Invalid URL in {path.relative_to(ROOT)}:{line_number}")
+                        stored_hash = row.get("url_sha256")
+                        if stored_hash:
+                            actual_hash = hashlib.sha256(row["url"].encode("utf-8")).hexdigest()
+                            if stored_hash.lower() != actual_hash:
+                                errors.append(f"URL hash mismatch in {path.relative_to(ROOT)}:{line_number}")
+                        output.write(line)
+                    except Exception as exc:
+                        errors.append(f"Invalid JSONL {path.relative_to(ROOT)}:{line_number}: {exc}")
+                        output.write(line)
+                        break
+            if changed:
+                os.replace(temporary, path)
+            else:
+                temporary.unlink(missing_ok=True)
+        except Exception as exc:
+            temporary.unlink(missing_ok=True)
+            errors.append(f"Cannot read JSONL {path.relative_to(ROOT)}: {exc}")
+
+    if repaired_jsonl_urls:
+        repaired.append(
+            f"Percent-encoded {repaired_jsonl_urls} malformed URL(s) in JSONL records and refreshed their SHA-256 hashes"
+        )
 
     if preserved_legacy_bad_urls:
         warnings.append(
