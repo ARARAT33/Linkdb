@@ -29,15 +29,20 @@ def load_json(path: Path):
 
 
 def valid_url_line(value: str) -> bool:
-    if not value or any(character.isspace() for character in value):
+    if not value:
         return False
     try:
         parsed = urlsplit(value)
         # Accessing .port also rejects malformed port values.
         _ = parsed.port
+        hostname = parsed.hostname or ""
+        # Raw spaces and Unicode may occur in legacy URL paths. They are
+        # accepted here; new crawler output percent-encodes path characters.
+        # Whitespace in the authority/hostname is never valid.
         return (
             parsed.scheme in {"http", "https"}
-            and bool(parsed.hostname)
+            and bool(hostname)
+            and not any(character.isspace() for character in hostname)
             and parsed.username is None
             and parsed.password is None
         )
