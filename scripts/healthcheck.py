@@ -147,6 +147,34 @@ def main() -> int:
             errors.append(f"Invalid index: {exc}")
 
     if index is not None:
+        expected_ids = set()
+        for manifest_path in sorted(LINKS.glob("*/manifest.json")):
+            try:
+                manifest = load_json(manifest_path)
+                if isinstance(manifest, dict) and manifest.get("run_id"):
+                    expected_ids.add(manifest["run_id"])
+            except Exception:
+                # The JSON validation above reports the exact broken manifest.
+                continue
+        if (LINKS / "legacy-migration.done").exists():
+            expected_ids.add("legacy-before-chunking")
+        actual_ids = {
+            run.get("run_id") for run in index.get("runs", [])
+            if isinstance(run, dict) and run.get("run_id")
+        }
+        missing_ids = expected_ids - actual_ids
+        if missing_ids:
+            if args.repair:
+                try:
+                    index = rebuild_index()
+                    atomic_json(INDEX, index)
+                    repaired.append("Restored missing crawl entries in data/index.json from manifests")
+                except Exception as repair_exc:
+                    errors.append(f"Index repair failed: {repair_exc}")
+            else:
+                errors.append("data/index.json is missing crawl run(s): " + ", ".join(sorted(missing_ids)))
+
+    if index is not None:
         for run in index.get("runs", []):
             if not isinstance(run, dict):
                 errors.append("Index contains a non-object run entry")
