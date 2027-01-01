@@ -1,13 +1,29 @@
 {
-  "generated_at_utc": "2026-12-31T14:27:08.280779+00:00",
-  "total_urls": 186,
-  "files": [
+  "format": "spidernet-jsonl-parts-v1",
+  "updated_at_utc": "2027-01-01T07:55:07.827083+00:00",
+  "storage": "data/c/links/",
+  "runs": [
     {
-      "date": "2026-12-31",
-      "file": "2026-12-31.jsonl",
-      "count": 186,
-      "bytes": 37074,
-      "sha256": "79625b559d38e62d9549100a08e3f5d13b1a4a966e185479f1627bb477f69e8a"
+      "run_id": "legacy-before-chunking",
+      "date_utc": "2027-01-01",
+      "new_urls": 277428,
+      "parts": [
+        "data/c/links/legacy-before-chunking/part-0001.jsonl",
+        "data/c/links/legacy-before-chunking/part-0002.jsonl"
+      ],
+      "source": "migrated link/data/full.json"
+    },
+    {
+      "run_id": "53098198404-1",
+      "date_utc": "2027-01-01",
+      "generated_at_utc": "2027-01-01T07:55:07.827083+00:00",
+      "attempted": 13152,
+      "successful_html": 9819,
+      "new_urls": 154289,
+      "pending_queue": 381874,
+      "parts": [
+        "data/c/links/53098198404-1/part-0001.jsonl"
+      ]
     }
   ]
 }

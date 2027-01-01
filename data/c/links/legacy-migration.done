@@ -1,0 +1,12 @@
+{
+  "source": [
+    "link/data/full.json",
+    "data/daily/*.jsonl",
+    "run/data/*.jsonl"
+  ],
+  "records": 277428,
+  "parts": [
+    "data/c/links/legacy-before-chunking/part-0001.jsonl",
+    "data/c/links/legacy-before-chunking/part-0002.jsonl"
+  ]
+}
