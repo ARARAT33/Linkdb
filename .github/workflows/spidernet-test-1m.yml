@@ -32,6 +32,12 @@ jobs:
           CRAWL_SECONDS: "60"
           CRAWL_WORKERS: "8"
         run: python scripts/crawl_cycle.py
+      - name: Test Internet Archive Save Page Now (maximum 3 pages)
+        env:
+          IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+          IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+          SAVE_NOW_LIMIT: "3"
+        run: python scripts/save_now.py
       - name: Validate crawl output
         run: python scripts/healthcheck.py --repair
       - name: Commit test crawl data and crawler state
