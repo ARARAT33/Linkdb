@@ -179,6 +179,7 @@ def main():
         if seed not in seen:
             seen.add(seed); new_rows[seed]={"url":seed,"url_sha256":hashlib.sha256(seed.encode()).hexdigest(),"discovered_at_utc":now.isoformat(),"source":"SpiderNet seed"}
     cache={}; deadline=time.monotonic()+BUDGET; attempted=succeeded=0
+    retry_later=set()
     print(f"Starting crawl: queue={len(queue)} workers={WORKERS} budget={BUDGET}s",flush=True)
     with cf.ThreadPoolExecutor(max_workers=WORKERS) as pool:
         while queue and time.monotonic()<deadline:
@@ -188,7 +189,7 @@ def main():
                 row=future.result(); attempted+=1; url=row["url"]
                 # Retry transient failures in a later cycle instead of losing them.
                 if row.get("error"):
-                    queue.append(url)
+                    retry_later.add(url)
                     continue
                 crawled.add(url)
                 if row.get("blocked") or row.get("non_html"): continue
@@ -199,6 +200,7 @@ def main():
                         new_rows[link]={"url":link,"url_sha256":hashlib.sha256(link.encode()).hexdigest(),"discovered_at_utc":now.isoformat(),"source":"SpiderNet crawl"}
                 new_rows[url]={"url":url,"url_sha256":hashlib.sha256(url.encode()).hexdigest(),"discovered_at_utc":now.isoformat(),"source":"SpiderNet crawl","domain":row.get("domain",""),"title":row.get("title",""),"description":row.get("description","")}
                 if attempted%100==0: print(f"Progress fetched={attempted} html={succeeded} new={len(new_rows)} pending={len(queue)}",flush=True)
+    queue.extend(sorted(retry_later))
     rows=sorted(new_rows.values(),key=lambda x:x["url"])
     parts=write_run_parts(run_dir,rows)
     write_set(SEEN,seen); write_set(CRAWLED,crawled); write_set(QUEUE,set(queue))
