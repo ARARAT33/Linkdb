@@ -1,0 +1,12 @@
+{
+  "date_utc": "2027-01-01",
+  "created_at_utc": "2027-01-01T16:15:48.258135+00:00",
+  "source_directory": "data/c/links",
+  "file": "spidernet-links-2027-01-01.zip",
+  "files_included": 5,
+  "zip_bytes": 24750626,
+  "zip_sha256": "50cb746407aef93b48945e60ae7ed7dee7e0a09377d5b0d208163507574fb815",
+  "archive_item": "spidernet-complete-links-2027-01-01",
+  "collection": "aweone",
+  "scope": "complete data/c/links directory"
+}
