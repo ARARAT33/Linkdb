@@ -32,17 +32,13 @@ def valid_url_line(value: str) -> bool:
         return False
     try:
         parsed = urlsplit(value)
+        # Accessing .port also rejects malformed port values.
+        _ = parsed.port
         return (
             parsed.scheme in {"http", "https"}
             and bool(parsed.hostname)
             and parsed.username is None
             and parsed.password is None
-            and parsed.port is not None or (
-                parsed.scheme in {"http", "https"}
-                and bool(parsed.hostname)
-                and parsed.username is None
-                and parsed.password is None
-            )
         )
     except ValueError:
         return False
@@ -67,7 +63,7 @@ def validate_ledger(path: Path, kind: str, repair: bool, errors: list, repaired:
         return
     relative = path.relative_to(ROOT)
     if repair:
-        atomic_text(path, "".join(value + "\\n" for value in valid_lines))
+        atomic_text(path, "".join(value + "\n" for value in valid_lines))
         repaired.append(f"Removed {invalid} malformed line(s) from {relative}; valid entries preserved")
     else:
         errors.append(f"{relative} contains {invalid} malformed line(s)")
