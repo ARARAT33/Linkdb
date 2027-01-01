@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -110,6 +111,7 @@ def main() -> int:
     args = parser.parse_args()
     errors = []
     repaired = []
+    warnings = []
 
     DATA.mkdir(parents=True, exist_ok=True)
     LINKS.mkdir(parents=True, exist_ok=True)
@@ -191,7 +193,8 @@ def main() -> int:
         validate_ledger(DATA / filename, "url", args.repair, errors, repaired)
     validate_ledger(DATA / "seen_hashes.txt", "hash", args.repair, errors, repaired)
 
-    # Validate every JSONL record in the data tree without rewriting records.
+    # Validate every JSONL record in the data tree without rewriting immutable records.
+    preserved_legacy_bad_urls = 0
     for path in sorted(DATA.rglob("*.jsonl")):
         try:
             with path.open("r", encoding="utf-8") as stream:
@@ -203,12 +206,47 @@ def main() -> int:
                         row = json.loads(line)
                         if not isinstance(row, dict) or not isinstance(row.get("url"), str):
                             raise ValueError("record must be an object with a string url")
+                        if not valid_url_line(row["url"]):
+                            if "legacy-before-chunking" in path.parts:
+                                preserved_legacy_bad_urls += 1
+                            else:
+                                errors.append(f"Invalid URL in {path.relative_to(ROOT)}:{line_number}")
+                        stored_hash = row.get("url_sha256")
+                        if stored_hash:
+                            actual_hash = hashlib.sha256(row["url"].encode("utf-8")).hexdigest()
+                            if stored_hash.lower() != actual_hash:
+                                errors.append(f"URL hash mismatch in {path.relative_to(ROOT)}:{line_number}")
                     except Exception as exc:
                         errors.append(f"Invalid JSONL {path.relative_to(ROOT)}:{line_number}: {exc}")
                         break
         except Exception as exc:
             errors.append(f"Cannot read JSONL {path.relative_to(ROOT)}: {exc}")
 
+    if preserved_legacy_bad_urls:
+        warnings.append(
+            f"Preserved {preserved_legacy_bad_urls} malformed URL record(s) in immutable legacy parts; "
+            "they were not rewritten or deleted."
+        )
+
+    # Verify archived snapshot part sizes and SHA-256 values against their manifests.
+    for manifest_path in sorted((DATA / "snapshots").rglob("manifest.json")):
+        try:
+            manifest = load_json(manifest_path)
+            for part in manifest.get("parts", []):
+                part_path = manifest_path.parent / part["file"]
+                if not part_path.is_file():
+                    errors.append(f"Missing snapshot part: {part_path.relative_to(ROOT)}")
+                    continue
+                if part_path.stat().st_size != part.get("bytes"):
+                    errors.append(f"Snapshot size mismatch: {part_path.relative_to(ROOT)}")
+                digest = hashlib.sha256(part_path.read_bytes()).hexdigest()
+                if digest != part.get("sha256"):
+                    errors.append(f"Snapshot checksum mismatch: {part_path.relative_to(ROOT)}")
+        except Exception as exc:
+            errors.append(f"Cannot verify snapshot {manifest_path.relative_to(ROOT)}: {exc}")
+
+    for warning in warnings:
+        print(f"WARNING: {warning}")
     for item in repaired:
         print(f"REPAIRED: {item}")
     if errors:
