@@ -59,8 +59,14 @@ class Parser(HTMLParser):
 
 def read_set(path):
     return {x.strip() for x in path.read_text(encoding="utf-8").splitlines() if x.strip()} if path.exists() else set()
+def atomic_write_text(path, content):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    temporary=path.with_name(path.name+".tmp")
+    temporary.write_text(content,encoding="utf-8")
+    os.replace(temporary,path)
+
 def write_set(path, values):
-    path.parent.mkdir(parents=True, exist_ok=True); path.write_text("".join(x+"\n" for x in sorted(values)), encoding="utf-8")
+    atomic_write_text(path,"".join(x+"\n" for x in sorted(values)))
 
 def robots_allowed(url, cache):
     p=urlsplit(url); origin=f"{p.scheme}://{p.netloc}"
@@ -80,30 +86,39 @@ def fetch_page(url, cache):
         p=urlsplit(url); origin=f"{p.scheme}://{p.netloc}"
         with LOCK: host_lock=HOST_LOCKS.setdefault(origin,threading.Lock())
         with host_lock:
-            if not robots_allowed(url,cache): return {"url":url,"blocked":True,"links":[]}
-            rp=cache[origin]; delay=max(1.0,float(rp.crawl_delay(UA) or 1.0))
+            if not robots_allowed(url,cache):
+                return {"url":url,"blocked":True,"links":[]}
+            rp=cache[origin]
+            delay=max(1.0,float(rp.crawl_delay(UA) or 1.0))
             wait=delay-(time.monotonic()-HOST_LAST.get(origin,0.0))
-            if wait>0: time.sleep(wait)
+            if wait>0:
+                time.sleep(wait)
+            # Keep the lock until the request starts and response headers arrive.
+            response=requests.get(url,headers={"User-Agent":UA,"Accept":"text/html,application/xhtml+xml"},
+                                  timeout=(8,18),allow_redirects=False,stream=True)
             HOST_LAST[origin]=time.monotonic()
-            response=requests.get(url,headers={"User-Agent":UA,"Accept":"text/html,application/xhtml+xml"},timeout=(8,18),allow_redirects=False,stream=True)
-        if 300<=response.status_code<400:
-            target=normalize(response.headers.get("location",""),url)
-            return {"url":url,"redirect":True,"links":[target] if target else []}
-        if response.status_code>=400: return {"url":url,"error":f"HTTP {response.status_code}","links":[]}
-        if "text/html" not in response.headers.get("content-type","").lower() and "xhtml" not in response.headers.get("content-type","").lower():
-            return {"url":url,"non_html":True,"links":[]}
-        chunks=[]; size=0
-        for chunk in response.iter_content(32768):
-            if not chunk: continue
-            size+=len(chunk)
-            if size>MAX_BODY: break
-            chunks.append(chunk)
-        parser=Parser(); parser.feed(b"".join(chunks).decode(response.encoding or "utf-8","replace"))
-        final=normalize(response.url) or url
-        links=sorted({v for x in parser.links if (v:=normalize(x,final))})
-        return {"url":final,"title":html.unescape(" ".join(" ".join(parser.title).split()))[:400],
-                "description":html.unescape(" ".join(parser.desc.split()))[:700],
-                "domain":urlsplit(final).hostname or "","links":links,"status_code":response.status_code}
+        with response:
+            if 300<=response.status_code<400:
+                target=normalize(response.headers.get("location",""),url)
+                return {"url":url,"redirect":True,"links":[target] if target else []}
+            if response.status_code>=400:
+                return {"url":url,"error":f"HTTP {response.status_code}","links":[]}
+            content_type=response.headers.get("content-type","").lower()
+            if "text/html" not in content_type and "xhtml" not in content_type:
+                return {"url":url,"non_html":True,"links":[]}
+            chunks=[]; size=0
+            for chunk in response.iter_content(32768):
+                if not chunk: continue
+                size+=len(chunk)
+                if size>MAX_BODY: break
+                chunks.append(chunk)
+            parser=Parser()
+            parser.feed(b"".join(chunks).decode(response.encoding or "utf-8","replace"))
+            final=normalize(response.url) or url
+            links=sorted({v for x in parser.links if (v:=normalize(x,final))})
+            return {"url":final,"title":html.unescape(" ".join(" ".join(parser.title).split()))[:400],
+                    "description":html.unescape(" ".join(parser.desc.split()))[:700],
+                    "domain":urlsplit(final).hostname or "","links":links,"status_code":response.status_code}
     except Exception as e: return {"url":url,"error":str(e)[:220],"links":[]}
 
 def write_run_parts(run_dir, rows):
@@ -170,8 +185,13 @@ def main():
             batch,queue=queue[:WORKERS*3],queue[WORKERS*3:]
             futures=[pool.submit(fetch_page,u,cache) for u in batch]
             for future in cf.as_completed(futures):
-                row=future.result(); attempted+=1; url=row["url"]; crawled.add(url)
-                if row.get("error") or row.get("blocked") or row.get("non_html"): continue
+                row=future.result(); attempted+=1; url=row["url"]
+                # Retry transient failures in a later cycle instead of losing them.
+                if row.get("error"):
+                    queue.append(url)
+                    continue
+                crawled.add(url)
+                if row.get("blocked") or row.get("non_html"): continue
                 succeeded+=1
                 for link in row.get("links",[]):
                     if link not in seen:
@@ -183,7 +203,7 @@ def main():
     parts=write_run_parts(run_dir,rows)
     write_set(SEEN,seen); write_set(CRAWLED,crawled); write_set(QUEUE,set(queue))
     manifest={"run_id":run_id,"date_utc":date,"generated_at_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"attempted":attempted,"successful_html":succeeded,"new_urls":len(rows),"pending_queue":len(queue),"parts":parts}
-    (run_dir/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    atomic_write_text(run_dir/"manifest.json",json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")
     index_path=DATA/"index.json"
     try: index=json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {}
     except Exception: index={}
@@ -192,9 +212,9 @@ def main():
         runs.append({"run_id":"legacy-before-chunking","date_utc":"2027-01-01","new_urls":migrated["records"],"parts":migrated["parts"],"source":"migrated link/data/full.json"})
     runs.append(manifest)
     index={"format":"spidernet-jsonl-parts-v1","updated_at_utc":manifest["generated_at_utc"],"storage":"data/c/links/","runs":runs}
-    index_path.write_text(json.dumps(index,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    atomic_write_text(index_path,json.dumps(index,ensure_ascii=False,indent=2)+"\n")
     summary={**manifest,"migrated_legacy_parts":(migrated or {}).get("parts",[])}
-    (DATA/"last_crawl.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    atomic_write_text(DATA/"last_crawl.json",json.dumps(summary,ensure_ascii=False,indent=2)+"\n")
     print(f"Cycle finished: attempted={attempted} successful_html={succeeded} new_urls={len(rows)} parts={len(parts)} pending={len(queue)}",flush=True)
 
 if __name__=="__main__": main()
