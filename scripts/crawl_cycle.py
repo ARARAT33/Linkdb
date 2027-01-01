@@ -40,7 +40,7 @@ def normalize(raw, base=None):
         port = u.port
         netloc = host if not port or (scheme == "http" and port == 80) or (scheme == "https" and port == 443) else f"{host}:{port}"
         query = sorted((k,v) for k,v in parse_qsl(u.query, keep_blank_values=True) if k.lower() not in TRACKING and not k.lower().startswith("utm_"))
-        path = quote(re.sub(r"/{2,}", "/", u.path or "/"), safe="/%:@!result = urlunsplit((scheme, netloc, re.sub(r"/{2,}", "/", u.path or "/"), urlencode(query, doseq=True), ""))'()*+,;=-._~")
+        path = quote(re.sub(r"/{2,}", "/", u.path or "/"), safe="/%:@!$&'()*+,;=-._~")
         result = urlunsplit((scheme, netloc, path, urlencode(query, doseq=True), ""))
         return result if len(result) < 2048 else None
     except Exception: return None
