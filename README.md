@@ -1,38 +1,50 @@
 # SpiderNet LinkDB
 
-GitHub-backed URL index and daily public-web archive for SpiderNet. The crawler runs entirely in GitHub Actions; no Cloudflare Worker, D1 database, or Backblaze bucket is required.
+GitHub-backed crawl storage and daily public-web archive for SpiderNet. Crawling and archiving run through GitHub Actions. The existing repository layout is retained; crawl output is stored per run under `data/c/links/`.
 
 ## Crawl schedule
 
 - Workflow: `.github/workflows/spidernet-cycle.yml`
-- Runs every 2 hours (UTC cron `0 */2 * * *`; this is also every 2 hours in Yerevan, Armenia).
-- Each cycle crawls for up to 110 minutes, then commits its queue, deduplication ledger, crawl ledger, metrics and updated public index.
-- The 22:00 Yerevan cycle finishes near midnight and uploads the completed Yerevan calendar day's URL delta to Internet Archive at 00:00 Yerevan time (20:00 UTC).
-- GitHub may delay scheduled workflow starts during high load, so the midnight upload is best-effort around 00:00 rather than a hard real-time guarantee.
+- Runs every 2 hours (UTC cron `0 */2 * * *`).
+- Each cycle crawls for up to 110 minutes, then saves per-run JSONL parts, a manifest, the shared index and crawler state.
+- Transient request failures are returned to the pending queue for a later cycle. Robots-denied and non-HTML pages are recorded as processed and are not repeatedly fetched.
+- The crawler identifies itself as SpiderNetBot, respects robots.txt, applies a per-host request interval, limits response size, and indexes HTML pages only.
 
-The crawler starts from the existing URL index and, on its first run, supplements it with the top 1,200 domains from the public Tranco list. It follows discovered links, normalizes and deduplicates URLs, stores pending work in `data/crawl_queue.txt`, records completed URLs in `data/crawled_urls.txt`, and stores the deduplication ledger in `data/seen_urls.txt`. It identifies itself as SpiderNetBot, respects each site's robots.txt rules, applies a minimum per-host request interval, and only indexes HTML pages.
+## Data layout
 
-## Public index
+- `data/c/links/<run-id>/part-*.jsonl` — immutable URL records collected during an individual crawl.
+- `data/c/links/<run-id>/manifest.json` — run metrics and the list of JSONL parts.
+- `data/c/links/legacy-before-chunking/` — preserved legacy records migrated into size-limited parts.
+- `data/index.json` — combined index of all crawl runs and their part paths.
+- `data/last_crawl.json` — latest crawl summary.
+- `data/crawl_queue.txt` — pending URLs.
+- `data/seen_urls.txt` and `data/crawled_urls.txt` — discovery and crawl-state ledgers.
 
-- `link/data/full.json` — full public URL index consumed by the SpiderNet website.
-- `data/daily/YYYY-MM-DD.jsonl` — URLs newly discovered during each Yerevan calendar day.
-- `data/last_crawl.json` — latest cycle's summary statistics.
-- `data/crawl_queue.txt` — URLs waiting to be crawled.
-- `data/seen_urls.txt` and `data/crawled_urls.txt` — deduplication and crawl-state ledgers.
+The public index is the manifest-based `data/index.json` plus the JSONL parts referenced by it. This repository does not recreate or overwrite the old `link/data/full.json` file.
 
-The website is deployed from the `ARARAT33/Spidernet` repository and reads `link/data/full.json` and `data/last_crawl.json` directly from this repository's raw GitHub URLs.
+## Automatic integrity checks and repair
 
-## Internet Archive
+`scripts/healthcheck.py` runs before and after crawling and before archiving. It checks Python syntax, JSON metadata, every JSONL record under `data/c/links/`, and all part paths referenced by `data/index.json`.
 
-At the end of each Yerevan day, the workflow uploads the daily JSONL delta and its checksum manifest to a dated Internet Archive item named `spidernet-links-YYYY-MM-DD`, in the `aweone` collection.
+The `--repair` option can rebuild a missing or invalid `data/index.json` from existing crawl manifests and the legacy migration marker. It does not delete, rewrite, or regenerate crawl records. If a source data part is missing or corrupt, the check fails visibly rather than silently discarding or inventing data.
 
-Required GitHub Actions secrets in this repository:
+Both workflows retry rejected Git pushes by fetching and rebasing on the latest branch. If a real content conflict remains, the workflow stops rather than overwriting remote data.
+
+## Daily complete archive
+
+- Workflow: `.github/workflows/daily-archive.yml`
+- Runs daily at 08:00 UTC.
+- Creates a ZIP containing the complete `data/c/links/` directory and uploads it to Internet Archive.
+- The ZIP includes all run folders, manifests, legacy parts and migration marker present at archive time.
+- The archive manifest records the ZIP size, file count and SHA-256 checksum.
+
+Required GitHub Actions secrets:
 
 - `IA_ACCESS_KEY` — Internet Archive IAS3 access key.
 - `IA_SECRET_KEY` — Internet Archive IAS3 secret key.
 
-No credentials are stored in source files. The manual `daily-archive.yml` workflow can be used to retry the current day's upload.
+The collection is configured as `aweone`. No credentials are stored in source files.
 
-## Running manually
+## Manual operation
 
-Use GitHub → Actions → **SpiderNet two-hour crawl cycles** → **Run workflow**. Manual runs execute one crawl cycle but do not trigger the midnight Internet Archive upload.
+Use GitHub → Actions → **SpiderNet two-hour crawl cycles** → **Run workflow** to start a crawl cycle, or **SpiderNet daily complete links ZIP** → **Run workflow** to create and upload a complete archive.
