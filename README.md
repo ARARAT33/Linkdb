@@ -26,7 +26,7 @@ The public index is the manifest-based `data/index.json` plus the JSONL parts re
 
 `scripts/healthcheck.py` runs before and after crawling and before archiving. It checks Python syntax, JSON metadata, every JSONL record under `data/`, and all part paths referenced by `data/index.json`.
 
-The `--repair` option can rebuild a missing or invalid `data/index.json` from existing crawl manifests and the legacy migration marker. It also removes only malformed lines from the queue, URL and hash ledgers while preserving valid entries. It does not delete, rewrite, or regenerate crawl records. If a source data part is missing or corrupt, the check fails visibly rather than silently discarding or inventing data.
+The `--repair` option can rebuild a missing or invalid `data/index.json` from existing crawl manifests and the legacy migration marker. It also removes only malformed lines from the queue, URL and hash ledgers while preserving valid entries. Malformed URLs already present in the immutable legacy migration parts are reported as warnings and left untouched to preserve the original archive. It does not delete, rewrite, or regenerate crawl records. If a source data part is missing or corrupt, the check fails visibly rather than silently discarding or inventing data.
 
 Both workflows retry rejected Git pushes by fetching and rebasing on the latest branch. If a real content conflict remains, the workflow stops rather than overwriting remote data.
 
