@@ -20,7 +20,7 @@ def read_results():
             for line in f:
                 try:
                     row = json.loads(line)
-                    if row.get("url"):
+                    if row.get("url") and row.get("status") not in {"rate_limited", "rejected", "error"}:
                         seen.add(row["url"])
                 except Exception:
                     continue
