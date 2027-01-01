@@ -118,7 +118,9 @@ def main():
                             state_text = str(state.get("status", "")).lower()
                             if state_text in {"success", "completed", "complete", "done"}:
                                 record["status"] = "archived"
-                                record["archive_url"] = state.get("archive_url") or state.get("archived_url") or state.get("url")
+                                candidate = state.get("archive_url") or state.get("archived_url")
+                                if isinstance(candidate, str) and "web.archive.org/web/" in candidate:
+                                    record["archive_url"] = candidate
                                 break
                             if state_text in {"failed", "error"}:
                                 record["status"] = "failed"
