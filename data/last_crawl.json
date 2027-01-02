@@ -1,13 +1,13 @@
 {
-  "run_id": "53235967527-1",
+  "run_id": "53289158306-1",
   "date_utc": "2027-01-02",
-  "generated_at_utc": "2027-01-02T04:19:42.424450+00:00",
-  "attempted": 8736,
-  "successful_html": 6360,
-  "new_urls": 100241,
-  "pending_queue": 469823,
+  "generated_at_utc": "2027-01-02T13:02:09.911327+00:00",
+  "attempted": 8064,
+  "successful_html": 5842,
+  "new_urls": 91193,
+  "pending_queue": 547376,
   "parts": [
-    "data/c/links/53235967527-1/part-0001.jsonl"
+    "data/c/links/53289158306-1/part-0001.jsonl"
   ],
   "migrated_legacy_parts": []
 }
